@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.png">
+<meta name="description" content="Portafolio de Mariana Cano, diseñadora gráfica y directora de arte en Medellín.">
+
+<title>UEPA, identidad comunicacional por Mariana Cano</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;display=swap">
+<style>
+@font-face{font-family:"UE Mont";font-weight:100 900;src:url("assets/e639125a7bb11b4c090d250b5abdc9f2.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"UE DM";font-weight:100 1000;src:url("assets/c442d5f6004bf4a8ea5b43728e077fe2.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"UE Man";font-weight:200 800;src:url("assets/fa0fcb410151ac2d38ddd37231e5b4ce.woff2") format("woff2");font-display:swap}
+
+@font-face{font-family:"Bootzy TM";src:url("assets/914775959b881dc2445cf12e2f684a62.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"RK Newsreader";font-style:italic;font-weight:200 800;src:url("assets/62e2d0082bc6e09982d1dad23fbcf44a.woff2") format("woff2");font-display:swap}
+body{margin:0;font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif;color:#3b2a2c;background:#fff}
+a{color:#3b2a2c;text-decoration:none}a:hover{color:#c42b34}img,video{display:block;width:100%}
+.bz{font-family:"Bootzy TM","Inter Tight",sans-serif;font-weight:400;letter-spacing:.012em;word-spacing:-.06em;line-height:.95;margin:0}
+a:focus-visible,button:focus-visible{outline:3px solid #c42b34;outline-offset:4px}
+.nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 32px;padding:14px clamp(20px,5vw,72px)}
+.nav nav{display:flex;gap:0 clamp(20px,2.6vw,38px);flex-wrap:wrap;font-size:17px;font-weight:700}.nav nav a{padding:12px 0}
+.sec{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(64px,6vw,86px) clamp(20px,5vw,72px) 0}
+.h2{font-size:clamp(44px,5.6vw,80px)}.p{font-size:19px;line-height:1.5;margin:0;max-width:34em;text-wrap:pretty}
+.cab{display:flex;flex-wrap:wrap;gap:20px 64px;justify-content:space-between;align-items:flex-end;margin-bottom:32px}.cab .p{flex:0 1 520px;text-wrap:balance}
+.r{border-radius:6px;overflow:hidden}.cov{height:100%;object-fit:cover}
+.portada{position:relative;height:clamp(440px,43vw,620px);overflow:hidden;background:#1b120c}.portada>img{height:100%;object-fit:cover;object-position:60% 40%}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,18,6,.62),rgba(40,18,6,.28) 55%,rgba(40,18,6,0))}
+.portada div{position:absolute;z-index:1;left:clamp(20px,5vw,72px);bottom:clamp(28px,4vw,56px);width:min(640px,78%);color:#fff}.portada p{margin:22px 0 0;font-size:clamp(20px,2vw,28px);line-height:1.2;font-weight:500;letter-spacing:-.01em}
+.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:24px 40px;margin:56px 0 0;border-top:2px solid #3b2a2c;padding-top:22px}.ficha dt{font-size:15px;color:#6a5558;margin-bottom:6px}.ficha dd{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.dos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(40px,7vw,104px);align-items:start}
+.lista{list-style:none;margin:0;padding:0}.lista li{padding:17px 0;border-bottom:1px solid #d9cfcb;font-size:clamp(20px,1.9vw,26px);line-height:1.25;font-weight:600;letter-spacing:-.015em}.lista li:first-child{padding-top:0}
+.nexo{position:relative;margin-top:clamp(64px,6vw,86px);height:clamp(420px,34vw,490px);overflow:hidden;background:#180d08}.nexo>img{height:100%;object-fit:cover;object-position:70% 40%}
+.nexo div{position:absolute;inset:0;max-width:1440px;margin:0 auto;box-sizing:border-box;padding:0 clamp(20px,5vw,72px);display:flex;flex-direction:column;justify-content:center;color:#fff}
+.nexo::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,8,4,.82),rgba(18,8,4,.45) 50%,rgba(18,8,4,0) 80%);z-index:0}.nexo div{z-index:1}
+.nexo strong{font-weight:500;font-size:clamp(60px,9vw,128px);line-height:.86;letter-spacing:-.045em}.nexo em{font-family:"RK Newsreader",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.03em;display:block;margin-left:.62em}.nexo p{margin:32px 0 0;font-size:19px;line-height:1.5;max-width:27em}
+.taller{display:grid;grid-template-columns:minmax(0,2.62fr) minmax(0,1fr);gap:16px}.plano{position:relative;background:#f5f2ed;min-height:300px;display:flex;align-items:center}.plano svg{width:100%;display:block}
+.plano button{position:absolute;right:20px;bottom:20px}.btn{font:600 17px/1 "Inter Tight",sans-serif;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid #3b2a2c;background:none;color:#3b2a2c;cursor:pointer;display:inline-flex;align-items:center;transition:background .2s,color .2s}.btn:hover{background:#3b2a2c;color:#fff}
+.guia path{stroke:#fc5b1f;stroke-opacity:.42;stroke-width:1;fill:none;stroke-dasharray:1}.traz path{fill:none;stroke:#212121;stroke-width:1.6;stroke-dasharray:1}.nod rect{fill:#fff;stroke:#212121;stroke-width:1.2}
+.traz,.nod{opacity:0}.arma .guia path{animation:rkd 1s ease-out both}.arma .traz{animation:rkv 4.6s linear both}.arma .traz path{animation:rkd 2s .5s cubic-bezier(.5,0,.2,1) both}.arma .nod{animation:rkn 4.6s linear both}
+.arma .rell path,.arma .rell image{animation:rkf 1s 3.1s cubic-bezier(.2,.7,.2,1) both}.arma .rell .k{animation-delay:3.5s}
+@keyframes rkd{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes rkf{from{opacity:0}to{opacity:1}}@keyframes rkv{0%,80%{opacity:1}100%{opacity:0}}@keyframes rkn{0%,42%{opacity:0}50%,72%{opacity:1}92%,100%{opacity:0}}
+.vers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}.vers div{height:148px;display:flex;align-items:center;justify-content:center}.vers svg{width:56%}.vers img{height:88px;width:auto}
+.paleta{display:flex;height:236px}.paleta button{flex:var(--n) 1 0;min-width:0;border:0;background:var(--c);color:var(--t);font:inherit;text-align:left;padding:22px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:flex-grow .5s cubic-bezier(.3,.9,.3,1)}.paleta button:hover{flex-grow:calc(var(--n) + 9)}.paleta b{font-size:clamp(26px,3vw,44px);letter-spacing:-.04em;line-height:1}.paleta button>span{font-size:17px;line-height:1.35;font-weight:600}.paleta small{font-size:16px;font-weight:400;display:block}
+.par{display:grid;grid-template-columns:1fr 1fr .72fr;gap:16px}
+.gestos{display:flex;flex-direction:column;justify-content:space-between;padding-left:28px;font-size:18px;font-weight:600}.gestos>div{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center}.gestos i{display:flex;align-items:center;justify-content:center}.gestos svg{height:46px;width:auto}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}.tab{font:600 18px/1.1 "Inter Tight",sans-serif;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid #3b2a2c;background:#fff;color:#3b2a2c;cursor:pointer}.tab[aria-selected=true]{background:#3b2a2c;color:#fff}
+.sist{display:flex;flex-wrap:wrap;gap:20px 64px;justify-content:space-between;margin-bottom:28px}.sist .p{flex:1 1 420px}.mues{display:flex;gap:8px;flex:0 1 420px}.mues span{flex:1;height:44px;border-radius:4px}
+.cuatro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.cuatro div{background:#efece6}.cuatro img{height:100%;object-fit:cover;animation:rkf .5s both}
+.apl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}.apl>*{border-radius:6px;overflow:hidden}.apl>*{position:relative}.apl span{position:absolute;inset:0}.apl img{height:100%;object-fit:cover}
+.web{display:grid;grid-template-columns:1.72fr 1fr;gap:16px;align-items:stretch}.web div{background:#f0efeb;display:flex;align-items:center}
+.inicio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7.4fr);gap:40px clamp(32px,4.4vw,64px);align-items:center}.inicio .tabs{margin-bottom:20px}.inicio .tab{font-size:16px;min-height:44px;padding:0 17px}.inicio .mues{max-width:340px}.inicio .mues span{height:32px}.inicio .cuatro{gap:12px}
+.feed{display:grid;grid-template-columns:472fr 809fr;gap:15px;align-items:start}.pieza{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#212121}.pieza img{height:100%;object-fit:cover}
+.pasos{position:absolute;left:43.5%;bottom:12px;display:flex;align-items:center;gap:2px;background:#fff;border-radius:999px;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}.pasos button{width:44px;height:44px;border:0;border-radius:50%;background:none;cursor:pointer;display:grid;place-items:center;color:#3b2a2c}.pasos button:hover{background:#3b2a2c;color:#fff}.pasos svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rejilla{display:grid;grid-template-columns:repeat(var(--k,5),minmax(0,1fr));gap:15px}.rejilla button{padding:0;border:0;background:#eee;aspect-ratio:4/5;border-radius:4px;overflow:hidden;cursor:pointer}.rejilla img{height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.rejilla button:hover img{transform:scale(1.06)}
+.sig{display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;align-items:flex-end;padding-bottom:clamp(72px,7vw,104px)}
+@media (max-width:800px){.inicio,.feed,.dos,.taller,.par,.web{grid-template-columns:minmax(0,1fr)}.vers{grid-template-columns:1fr 1fr}.cuatro{grid-template-columns:1fr 1fr}.taller>video{aspect-ratio:4/5}.gestos{gap:22px;padding:16px 0 0}.apl>*{grid-column:span 12!important;grid-row:auto!important;aspect-ratio:4/3}.apl>:nth-child(n+5){grid-column:span 6!important;aspect-ratio:3/4!important}.plano{padding-bottom:64px}
+.paleta{flex-direction:column;height:560px}.nexo{height:560px}.nexo::before{background:rgba(18,8,4,.58)}.inicio .tab{width:auto}.rejilla{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+.fin{display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;align-items:center;padding-top:clamp(72px,7vw,104px);padding-bottom:clamp(72px,7vw,104px)}.fin div{display:flex;flex-wrap:wrap;gap:12px}.btn.r{overflow:visible;background:#c42b34;border-color:#c42b34;color:#fff;border-radius:999px}.btn.r:hover{background:#3b2a2c;border-color:#3b2a2c}.btn svg{width:18px;margin-right:9px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.vis{display:grid;gap:15px;align-items:start}.vis .pieza{background:#eee}
+.paneles{display:flex;height:clamp(460px,40vw,580px);gap:6px}.paneles button{flex:1 1 0;min-width:0;position:relative;border:0;padding:0;overflow:hidden;cursor:pointer;background:#222;transition:flex-grow .6s cubic-bezier(.2,.9,.25,1)}.paneles button:hover,.paneles button:focus-visible{flex-grow:1.9}.paneles img{position:absolute;inset:0;height:100%;object-fit:cover}.paneles span{position:absolute;left:0;right:0;bottom:0;padding:80px 22px 22px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.72));color:#fff;text-align:left;font:700 clamp(20px,1.75vw,25px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em}.paneles small{display:block;font-size:16px;font-weight:500;letter-spacing:0;margin-top:5px}
+.camp .cab{margin-bottom:28px}.mes{font-size:18px;font-weight:600;margin:0 0 10px;color:#6a5558}.fila{display:grid;gap:16px;margin-top:16px}.fila .r{aspect-ratio:1}.fila img{height:100%;object-fit:cover}.k4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.dueto{display:grid;grid-template-columns:minmax(0,1fr) 265px;gap:16px;height:471px;margin-bottom:16px}.dueto img,.dueto video{height:100%;object-fit:cover;object-position:0 50%}
+@media (max-width:800px){.vis{grid-template-columns:minmax(0,1fr)!important}.k4{grid-template-columns:1fr 1fr}.paneles{flex-direction:column;height:640px}.dueto{grid-template-columns:minmax(0,1fr);height:auto}.dueto .r{aspect-ratio:1.5}.dueto .v{aspect-ratio:9/16}}
+.mt{font-family:"UE Mont","Inter Tight",sans-serif}
+.portada.ue{background:#281a32}.portada.ue::after{background:linear-gradient(90deg,rgba(30,18,40,.5),rgba(30,18,40,0) 60%)}.portada.ue>img{object-position:78% 50%}.portada.ue p{font-family:"UE Mont",sans-serif;font-weight:700}
+.duelo{display:grid;gap:14px}.duelo div{border:2px solid;border-radius:14px;padding:22px 26px;font-size:18px;line-height:1.4}.duelo strong{display:block;font:800 21px/1.2 "UE Mont",sans-serif;margin-bottom:6px}.duelo div:last-child{background:#281a32;border-color:#281a32;color:#faf8f4}
+.idea{position:relative;margin-top:clamp(64px,6vw,86px);background:#ff5a45;color:#281a32;overflow:hidden}.idea div{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(64px,7vw,100px) clamp(20px,5vw,72px)}.idea strong{display:block;font:900 clamp(46px,8vw,116px)/.94 "UE Mont",sans-serif;letter-spacing:-.045em;text-transform:uppercase;max-width:9.6em;position:relative}.idea svg{position:absolute;right:clamp(16px,6vw,96px);top:clamp(20px,5vw,70px);width:clamp(80px,13.5vw,196px)}.idea svg path{fill:#fff1c6}.idea p{margin:30px 0 0;font-size:20px;line-height:1.5;max-width:33em;position:relative}
+.habla{margin:0;padding:0;list-style:none}.habla li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:8px 28px;padding:17px 0;border-bottom:1px solid #d9cfcb;align-items:baseline}.habla s{color:#6a5558;font-size:18px}.habla b{font:700 clamp(19px,1.7vw,24px)/1.25 "UE Mont",sans-serif;letter-spacing:-.02em;color:#281a32}
+.termo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7.2fr);gap:16px}.niv{display:grid;gap:10px}.niv button{text-align:left;border:2px solid #281a32;border-radius:14px;background:#fff;color:#281a32;padding:18px 22px;cursor:pointer;font:500 17px/1.4 "Inter Tight",sans-serif}.niv strong{display:block;font:800 24px/1.1 "UE Mont",sans-serif;margin-bottom:6px}.niv button[aria-pressed=true]{background:#ff5a45;border-color:#ff5a45}.escena2{background:#faf8f4;border-radius:14px;overflow:hidden;min-height:260px;position:relative}.escena2 img{position:absolute;inset:0;height:100%;object-fit:contain;animation:rkf .45s both}.escena2 img.lleno{object-fit:cover}
+.sis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.sis>div{border-radius:14px;min-height:210px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;font-size:17px;line-height:1.35}.sis b{font:800 22px/1.1 "UE Mont",sans-serif}.letra{background:#faf8f4;color:#281a32}.letra i{font-style:normal;font-size:84px;line-height:1;letter-spacing:-.04em}
+.tienda{display:grid;grid-template-columns:minmax(0,1fr) 262px 262px;gap:20px;height:620px}.marco{border-radius:14px;overflow:hidden;box-shadow:0 0 0 2px #281a32;overflow-y:auto;scrollbar-width:thin;background:#faf8f4}.marco.tel{border-radius:30px;box-shadow:0 0 0 7px #281a32;margin:7px}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.reels button{position:relative;aspect-ratio:9/16;border:0;padding:0;border-radius:14px;overflow:hidden;cursor:pointer;background:#281a32}.reels video{height:100%;object-fit:cover}.reels i{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px;border-radius:50%;background:#fff1c6;display:grid;place-items:center;transition:transform .25s}.reels button:hover i{transform:scale(1.08)}.reels i svg{width:26px;margin-left:4px}
+@media (max-width:800px){.termo,.tienda{grid-template-columns:minmax(0,1fr);height:auto}.marco{height:460px}.marco.tel{height:560px;width:270px;margin:7px auto}.escena2{aspect-ratio:1.5;min-height:0;width:100%}.sis>div{min-width:0;padding:18px}.sis svg{max-width:100%}.sis,.reels{grid-template-columns:1fr 1fr}.habla li{grid-template-columns:minmax(0,1fr)}.idea svg{opacity:.55}}
+</style>
+</helmet>
+<div style="width:100%;overflow:hidden">
+<header class="nav" ref="{{tope}}"><a class="bz" href="index.html" style="font-size:26px">MARIANA´S<br>PORTFOLIO</a>
+<nav><a href="proyectos.html">Proyectos</a><a href="lab-ia.html">Lab IA</a><a href="sobre-mi.html">Sobre mí y contacto</a></nav></header>
+<section class="portada ue"><img src="assets/fdd2bbdde2ebbfc7b7007ada1eb8d8b6.webp" alt="Mujer sonriendo con audífonos lila sobre fondo morado, imagen principal de UEPA" loading="lazy">
+<div><svg viewBox="97 84 891 348" role="img" aria-label="Uepa" style="width:min(460px,92%);display:block"><path fill="#f7f5f1" fill-rule="evenodd" d="M 272.4 208.4 C 277.7 208.3 281.0 211.8 280.9 215.8 L 279.9 297.7 C 279.5 326.0 263.3 351.4 239.0 365.3 C 213.3 380.0 183.3 381.7 155.3 372.2 C 122.2 361.1 99.2 331.4 99.0 296.3 L 98.6 209.5 L 158.1 209.1 L 159.6 294.6 C 159.9 311.4 175.2 322.4 189.7 322.3 C 206.7 322.2 219.9 310 220.2 292.0 L 221.5 209.3 Z M 272.4 208.4 "/><path fill="#fa7054" fill-rule="evenodd" d="M 979.5 181.5 L 914.5 219.4 L 881.5 237.4 C 875.5 228.8 870.6 219.6 868.6 209.3 L 955.2 147.4 C 959.2 144.5 965.2 140.9 969.6 144.7 C 975.8 150.1 977.2 158.8 981.1 165.8 C 983.9 170.7 985.9 177.7 979.5 181.5 "/><path fill="#fa7054" fill-rule="evenodd" d="M 856.4 191.6 C 845.8 189.4 838.5 184.5 830.0 178.1 L 864.5 95.7 C 866.0 91.9 867.9 89.2 871.0 88.1 C 876.3 86.2 895.5 95.1 901.9 105.5 Z M 856.4 191.6 "/><path fill="#f7f5f1" fill-rule="evenodd" d="M 594.2 290.1 C 594.2 269.6 579.7 255.3 560.9 255.4 C 543.7 255.5 530.0 270.6 529.3 289.1 C 528.6 308.3 542.7 323.9 561.2 324.5 C 579.3 325.0 594.1 310.4 594.2 290.1 M 528.9 429.6 L 469.1 429.9 L 468.9 206.8 L 527.9 206.5 L 530.2 222.3 C 536.0 215.5 542.2 210.7 550.5 207.4 C 584.7 194.2 622.5 207.2 640.2 239.6 C 658.4 273.0 657.0 312.3 638.0 345.0 C 614.3 382.4 559.1 389.8 529.8 357.8 Z M 528.9 429.6 "/><path fill="#2b1c2f" fill-rule="evenodd" d="M 594.2 290.1 C 594.1 310.4 579.3 325.0 561.2 324.5 C 542.7 323.9 528.6 308.3 529.3 289.1 C 530.0 270.6 543.7 255.5 560.9 255.4 C 579.7 255.3 594.2 269.6 594.2 290.1 "/><path fill="#f7f5f1" fill-rule="evenodd" d="M 781.9 292.2 C 783.1 272.1 768.5 255.9 750.5 255.4 C 731.7 255.0 717.8 270.0 717.3 289.3 C 716.7 308.5 729.9 323.9 748.2 324.6 C 765.8 325.2 780.8 312.4 781.9 292.2 M 786.8 374.0 L 785.5 355.8 C 772.0 371.6 752.9 378.8 732.1 377.3 C 704.3 375.3 680.9 359.9 668.6 335.0 C 655.7 308.9 655.1 279.9 665.1 252.9 C 677.3 220.1 707.5 200.1 742.8 202.5 C 759.7 203.7 774.1 210.2 785.6 222.5 L 787.4 206.9 L 844.2 207.2 L 844.1 373.3 Z M 786.8 374.0 "/><path fill="#2b1c2f" fill-rule="evenodd" d="M 781.9 292.2 C 780.8 312.4 765.8 325.2 748.2 324.6 C 729.9 323.9 716.7 308.5 717.3 289.3 C 717.8 270.0 731.7 255.0 750.5 255.4 C 768.5 255.9 783.1 272.1 781.9 292.2 "/><path fill="#f7f5f1" fill-rule="evenodd" d="M 403.7 273.6 C 400.3 256.4 387.2 249.2 372.5 250.2 C 360.4 251.0 349 260.1 345.1 274.0 Z M 408.7 310.6 L 453.1 332.1 C 441 359.3 415.5 374.0 387.3 377.0 C 359.4 379.9 331.8 370.9 313.4 352.0 C 293.1 331.2 285.2 303.5 289.6 274.4 C 295.8 232.8 328.6 202.5 371.2 202.3 C 395.2 202.3 418.6 209.7 435.6 226.8 C 456.1 247.4 463.8 276.9 459.8 305.5 L 346.3 305.9 C 349.2 321.2 361.1 329.3 374.6 330.3 C 388.1 331.4 400.8 325.7 408.7 310.6 "/><path fill="#2b1c2f" fill-rule="evenodd" d="M 403.7 273.6 L 345.1 274.0 C 349 260.1 360.4 251.0 372.5 250.2 C 387.2 249.2 400.3 256.4 403.7 273.6 "/></svg><p>Cada compra merece un ¡uepa!</p></div></section>
+
+<section class="sec">
+<div class="dos"><h1 class="bz h2">una tienda que celebra contigo</h1>
+<p class="p" style="font-size:clamp(20px,1.7vw,24px)">UEPA es una tienda colombiana en línea de tecnología y hogar. La marca ya existía. En RCKT la fortalecimos y definimos cómo se ve, cómo habla y cómo usa sus colores y su fotografía, desde la tienda hasta las redes.</p></div>
+<dl class="ficha"><div><dt>Cliente</dt><dd>UEPA</dd></div><div><dt>Año</dt><dd>2026</dd></div><div><dt>Mi rol</dt><dd>Dirección de arte y diseño, en RCKT</dd></div><div><dt>Entregables</dt><dd>Estrategia creativa, sistema visual, tienda, campañas y redes</dd></div><div><dt>Herramientas</dt><dd>Illustrator, Photoshop e IA generativa</dd></div></dl>
+</section>
+
+<section class="sec dos">
+<div><h2 class="bz h2">el reto</h2><p class="p" style="margin-top:24px">Limpia para vender, alegre para enamorar. La respuesta no era elegir, era decidir dónde vive cada cosa.</p></div>
+<div class="duelo"><div style="border-color:#281a32;color:#281a32"><strong>Si gana solo la limpieza</strong>La tienda se vuelve clínica y se olvida.</div><div style="border-color:#ff5a45;color:#281a32"><strong>Si gana solo la alegría</strong>Se vuelve ruidosa y no vende.</div><div><strong>Si cada una tiene su lugar</strong>Da ganas de comprar y no deja dudas.</div></div>
+</section>
+
+<section class="idea"><svg viewBox="116 101 358 316" aria-hidden="true"><path fill="#fa7054" fill-rule="evenodd" d="M 247.6 410.0 C 237.5 415.3 229.5 411.4 225.3 403.6 L 213.6 381.9 C 210.0 375.2 201.3 357.5 210.3 351.8 L 408.6 228.1 C 414.8 224.3 419.5 220.5 426.1 221.1 C 432.0 221.6 439.9 224.8 443.4 231.6 L 467.5 277.2 C 472.1 286 466.2 295.9 457.6 300.4 Z M 247.6 410.0 "/><path fill="#fa7054" fill-rule="evenodd" d="M 165.1 318.1 L 125.5 299.2 C 120.3 296.7 117.8 290.6 120.4 284.9 L 197.8 119.1 C 202.6 108.7 211.8 102.9 222.1 107.8 L 259.9 125.5 C 266.3 128.5 272.4 130.5 274.7 135.6 C 278.1 143.6 275.5 149.3 271.3 156.5 L 181.0 312.1 C 178.1 317.0 170.7 320.7 165.1 318.1 "/></svg><div><h2 style="margin:0"><strong>Cada compra merece un ¡uepa!</strong></h2><p>En Colombia, “¡uepa!” es lo que sale solo cuando uno celebra o encuentra algo bueno. El nombre ya hacía la mitad del trabajo. Pusimos una regla: un solo ¡uepa! por pieza, porque si aparece en todo, deja de celebrar.</p></div></section>
+
+<section class="sec dos">
+<div><h2 class="bz h2">así habla</h2><p class="p" style="margin-top:24px">Corto, de tú, positivo y útil. La alegría está en la idea y la confianza, en la precisión.</p></div>
+<ul class="habla"><li><s>16 GB de RAM</s><b>Más espacio para tus ideas.</b></li><li><s>Cancelación activa de ruido</s><b>Concéntrate en lo que sí importa.</b></li><li><s>¡Última oportunidad!</s><b>Qué bueno encontrarlo a este precio.</b></li><li><s>Su pedido ha sido procesado</s><b>¡Uepa! Se nota que lo querías.</b></li></ul>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">el termómetro de alegría</h2><p class="p">La alegría sube donde hay que seducir y baja donde hay que pagar. Toca cada nivel.</p></div>
+<div class="termo"><div class="niv"><sc-for list="{{niveles}}" as="n"><button type="button" aria-pressed="{{n.on}}" onClick="{{n.ver}}"><strong>{{n.t}}</strong>{{n.d}}</button></sc-for></div><div class="escena2"><img key="{{nSrc}}" src="{{nSrc}}" alt="{{nAlt}}" class="{{nCls}}"></div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">cada cosa con su trabajo</h2><p class="p">Cuatro colores y tres tipografías. La chispa sale del logo y marca lo que se celebra. El arco nace de la U y abraza el producto.</p></div>
+<div class="sis"><div style="background:#281a32;color:#faf8f4"><b>Ciruela</b><span>#281A32<br>Ordena y da confianza</span></div><div style="background:#faf8f4;color:#281a32;box-shadow:inset 0 0 0 1px #d9cfcb"><b>Marfil</b><span>#FAF8F4<br>El aire de la tienda</span></div><div style="background:#ff5a45;color:#281a32"><b>Coral</b><span>#FF5A45<br>Energía de campaña</span></div><div style="background:#fff1c6;color:#281a32"><b>Amarillo</b><span>#FFF1C6<br>Pausas cálidas</span></div></div>
+<div class="sis" style="margin-top:16px"><div class="letra"><i style="font-family:'UE Mont';font-weight:900">Aa</i><span><b>Montserrat</b><br>Titulares y cifras</span></div><div class="letra"><i style="font-family:'UE DM'">Aa</i><span><b style="font-family:'UE DM'">DM Sans</b><br>Textos y precios</span></div><div class="letra"><i style="font-family:'UE Man';font-weight:600">Aa</i><span><b style="font-family:'UE Man'">Manrope</b><br>Etiquetas y datos</span></div><div style="background:#281a32;align-items:center;justify-content:center"><svg viewBox="0 0 240 170" style="height:166px" role="img" aria-label="La chispa y el arco de UEPA"><path d="M20 170V90a60 60 0 0 1 120 0v80z" fill="#ff5a45"/><svg x="152" y="18" width="74" height="60" viewBox="116 101 358 316"><path fill="#fa7054" fill-rule="evenodd" d="M 247.6 410.0 C 237.5 415.3 229.5 411.4 225.3 403.6 L 213.6 381.9 C 210.0 375.2 201.3 357.5 210.3 351.8 L 408.6 228.1 C 414.8 224.3 419.5 220.5 426.1 221.1 C 432.0 221.6 439.9 224.8 443.4 231.6 L 467.5 277.2 C 472.1 286 466.2 295.9 457.6 300.4 Z M 247.6 410.0 "/><path fill="#fa7054" fill-rule="evenodd" d="M 165.1 318.1 L 125.5 299.2 C 120.3 296.7 117.8 290.6 120.4 284.9 L 197.8 119.1 C 202.6 108.7 211.8 102.9 222.1 107.8 L 259.9 125.5 C 266.3 128.5 272.4 130.5 274.7 135.6 C 278.1 143.6 275.5 149.3 271.3 156.5 L 181.0 312.1 C 178.1 317.0 170.7 320.7 165.1 318.1 "/></svg></svg></div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">la tienda</h2><p class="p">La home inspira y el catálogo resuelve. Cada bloque tiene un solo trabajo. Desliza dentro de cada pantalla.</p></div>
+<div class="tienda"><div class="marco" tabindex="0" role="region" aria-label="Home de UEPA en computador"><img src="assets/e1dfb968bc02f91f1bcf348da8275bb0.webp" alt="Diseño de la home de UEPA: hero, marcas, categorías y destacados" loading="lazy"></div><div class="marco tel" tabindex="0" role="region" aria-label="Home de UEPA en celular"><img src="assets/e67e17f67cd57cd86ce71652a75a03c8.webp" alt="Inicio de la tienda UEPA en celular" loading="lazy"></div><div class="marco tel" tabindex="0" role="region" aria-label="Categorías de UEPA en celular"><img src="assets/8e28e4a31670f81b1df350e325406ca2.webp" alt="Categorías de la tienda UEPA en celular" loading="lazy"></div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">una foto, cuatro mensajes</h2><p class="p">Una sola producción sirve todo el año. Cambian la luz, la cinta y el titular, y la marca sigue siendo la misma.</p></div>
+<div class="tabs" role="tablist" aria-label="Mensajes"><sc-for list="{{msj}}" as="t"><button type="button" role="tab" class="tab" aria-selected="{{t.sel}}" onClick="{{t.ver}}">{{t.n}}</button></sc-for></div>
+<div class="r" style="aspect-ratio:3840/1864;background:#281a32"><img key="{{mSrc}}" src="{{mSrc}}" alt="{{mAlt}}" style="animation:rkf .5s both"></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">expectativa</h2><p class="p">Cuatro reels para antojar antes de mostrar. Tócalos para verlos con sonido.</p></div>
+<div class="reels"><sc-for list="{{reels}}" as="v"><button type="button" onClick="{{v.ver}}" aria-label="{{v.a}}"><video ref="{{v.ref}}" src="{{v.src}}" poster="{{v.poster}}" preload="none" playsinline=""></video><sc-if value="{{v.quieto}}"><i><svg viewBox="0 0 24 24"><path d="M4 2l18 10L4 22z" fill="#281a32"/></svg></i></sc-if></button></sc-for></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">el feed</h2><p class="p">Marca, humor muy colombiano, consejos para elegir y un diciembre de regalos que sí se usan. Toca una pieza y pasa el carrusel.</p></div>
+<div class="vis" style="grid-template-columns:473fr 808fr"><div class="pieza" style="aspect-ratio:0.8"><img src="{{feedSrc}}" alt="{{feedAlt}}">
+<sc-if value="{{feedVarias}}"><div class="pasos"><button type="button" aria-label="Pieza anterior" onClick="{{feedAntes}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><span aria-live="polite">{{feedCuenta}}</span><button type="button" aria-label="Pieza siguiente" onClick="{{feedSigue}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></sc-if></div>
+<div class="rejilla" style="--k:5"><sc-for list="{{feedLista}}" as="f"><button type="button" style="aspect-ratio:0.8" onClick="{{f.ver}}" aria-label="{{f.a}}"><img src="{{f.src}}" alt="" loading="lazy"></button></sc-for></div></div>
+</section>
+<section class="sec fin"><h2 class="bz h2">sigue explorando</h2>
+<div><a class="btn r" href="proyectos.html">Volver al archivo creativo</a><a class="btn" href="index.html">Volver al inicio</a><button type="button" class="btn" onClick="{{subir}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7"/></svg>Volver arriba</button></div></section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 7321}}'>
+const FEED = [{"t": "La tía encontró el micrófono", "p": ["assets/3aec3c7947af23e522197e999bda72a2.webp", "assets/0235cc6a2326c0de56c5569b840ded1e.webp", "assets/ff55412b828ee24f7bd0b7ea559c317c.webp", "assets/ae95c1d41871fb7582dfa30d4df26096.webp", "assets/1771feb29221479467a662ef0c306bbd.webp", "assets/8fa5ebb7bafde4b010e5f4f7e527178f.webp"]},
+{"t": "Una tienda nueva de tecnología y hogar", "p": ["assets/bc7ed445a3cf49dcf5055186cb8a6f0e.webp", "assets/5727842f5300dacbfb93695a62322776.webp", "assets/ceba26c84ff4f8734b7b7845fe41dccf.webp", "assets/e5dc426175fcc8dbf073e14376fee76d.webp", "assets/5ae45657dd318616c058eb74edecf1d8.webp", "assets/861df5085984648ef2cad6281e295900.webp"]},
+{"t": "5 pistas de lo que viene", "p": ["assets/ded3c75aa3bc7aa4fc8e82529952bf56.webp", "assets/b5754a3e941af1bf36113c5c55f2cb53.webp", "assets/26477af2d089bd8990f17fa82a19ee99.webp", "assets/f68d2357ccfebd7ae98781868b172237.webp", "assets/4a537e04865a7bd66c5deda1cb58987b.webp", "assets/9e035247d3f3f2deccdf95140585e570.webp", "assets/df45589cddbcd9d3ab520d39bef21501.webp"], "m": "assets/b5754a3e941af1bf36113c5c55f2cb53.webp"},
+{"t": "Qué bueno encontrarlo", "p": ["assets/a44a518a1a864efc443da7e12b534799.webp"]},
+{"t": "¿Por dónde empiezas?", "p": ["assets/f5246902d050895c46c6ae1ac279ae72.webp", "assets/92a38eec08733afbc06dd73e155c7f20.webp", "assets/91d5136ea64470fdd62c6a1311373351.webp", "assets/a7e162dcdf4b576286cdf16d3c88e7d9.webp", "assets/00782c8e8776c8357c6cc083374eaa1e.webp"]},
+{"t": "5 cosas que vas a encontrar en UEPA", "p": ["assets/bccf09731c9c0bf200cd2910bc25ce0d.webp", "assets/a07ec40c60b32414439d7f5dd548d38a.webp", "assets/569b57e7ec447c05aca5e5e74f8837bd.webp", "assets/2ed2212a5c5faf1cd998a6fff0c6985d.webp", "assets/ddd12c6302fdaebde7caf9b259f01fa6.webp", "assets/4e4e802ddee3fcdb54273b35a8aa54ac.webp"]},
+{"t": "Algo bueno está por destaparse", "p": ["assets/e6a6ae9dcd1dfd5f43421ee36836ac59.webp"]},
+{"t": "El regalo después del regalo", "p": ["assets/bcc4cfdfd69929201447189b870624f8.webp", "assets/14f5bde00a9f7b98173a318783d47115.webp", "assets/3dadf7ec53acd6969d041de342365a58.webp", "assets/026fa2c6003a210f4a3d9773f2fad252.webp", "assets/69463b5c7c4fd43ae9e4a4f287bfca90.webp"]},
+{"t": "Antes de elegir audífonos, mira esto", "p": ["assets/965e3b031e30d33b9503edc04cdb3e78.webp", "assets/e6c873447b7f98c8cb061170c0b5648d.webp", "assets/cd171baccf9f1392e4a34a55560f2072.webp", "assets/6319e36d4c65753ce796be4399cb928c.webp", "assets/a112ba1de006f631c7a48021493f10fb.webp"]},
+{"t": "El diciembre que sí se usa", "p": ["assets/0bfa3a488f055829fd7e8560465f8f19.webp", "assets/4685613407eb72a4803aa34c63433c66.webp", "assets/6139c999be5a9651d6d61eb436a86def.webp", "assets/7d5ff4c579e442c0177ae61ffa8c0682.webp", "assets/aaaa7def351d5d57893a9f10cad2e665.webp", "assets/02561f7dd19ba12b0e525f3e6670f1ce.webp"]},
+{"t": "Tu próximo ¡uepa! suena así", "p": ["assets/0107ac32b20574b1305b18c59ede3e3d.webp"]},
+{"t": "¿Cuál es para ti?", "p": ["assets/285816fb53802b17b4dc9c0ed19e8b15.webp", "assets/f7aabbe2b87fbc08e39a7193b5161dbb.webp", "assets/5dec6f26f2c0aebf34f9c644991f4d92.webp", "assets/00b1653cad80b3bd66efa81443ac2aea.webp", "assets/199f339fbe17d2748784faebddc76402.webp"]},
+{"t": "Llegó la visita, el café ya está", "p": ["assets/48bebd23e0911914583fb9742b270936.webp"]},
+{"t": "Dime cómo es", "p": ["assets/993c287a6ed7eddc4f67580ef935597c.webp", "assets/2fa0e4a097d08fa9879bd463c9e927ab.webp", "assets/fccbb57609389f906bc4c9a76840c2dc.webp", "assets/690e974de6b9fbeed9ae5ef55fc0446c.webp", "assets/e907fbd0073e7d495b25ddf96558a21c.webp", "assets/610a9ca40d1d77444fa916f13f64bbca.webp"]},
+{"t": "Lo que pedí en el amigo secreto", "p": ["assets/6a795d49ef62eb93f3418fd33289ecdb.webp", "assets/0138eec2272dbbe4e6818d49015cd5d0.webp", "assets/5f6e71de75384fcec15bdff6ab0cd2e5.webp", "assets/58456dd47aca133e3719c469d6d77b2f.webp", "assets/d63fdc6714f46e7f501e6c4d102dd9f5.webp", "assets/6d7bef3234bb35930e57d75050f3748a.webp"]},
+{"t": "Que el 2027 tenga muchos ¡uepa!", "p": ["assets/ce434b028e687a8b44c858f4e7b4bbdf.webp"]}];
+const NIV = [{"t": "Calma", "d": "Catálogo, ficha, carrito y pago. Voz literal y útil.", "s": "assets/80b4296ff1a19ffee97b10f11aa177d0.webp", "a": "Productos del catálogo sobre fondo claro"},
+{"t": "Chispa", "d": "Home, categorías y empaque. Voz cercana, con guiño.", "s": "assets/2928782ab0c9deea3fbc0a7de9168cb5.webp", "a": "Banners de categoría en coral"},
+{"t": "Fiesta", "d": "Campañas, fechas y redes. Voz celebradora y atrevida.", "s": "assets/b032f6f9eb89ecd23fe614713d136e71.webp", "a": "Banner Tu café favorito empieza en casa"}];
+const MSJ = [{"n": "Marca", "s": "assets/9b08e22a4dd08f750f80e9495d80d3d6.webp", "a": "¡Uepa! Llegó la tienda que celebra contigo"},
+{"n": "Oferta", "s": "assets/1971000283bfff774337c7d7006d3c2d.webp", "a": "Precios de lanzamiento"},
+{"n": "Black Friday", "s": "assets/089164a99d23755f4269e365b7a98916.webp", "a": "Black ¡uepa!"},
+{"n": "Prima", "s": "assets/41d27b95a9edf28485bcb5449c566be7.webp", "a": "Tu prima merece un ¡uepa!"}];
+const REEL = [{"s": "assets/3a6fb5b52b4d8bd76efbff68032ab1c6.mp4", "p": "assets/4915cff266fd240fc083f9175968f1d5.webp", "a": "Algo se asoma"},
+{"s": "assets/e5a1947cc82f4afe9f469d5369d2299c.mp4", "p": "assets/9095b76fefe4c2766bbe076441f348d1.webp", "a": "Café en casa"},
+{"s": "assets/a656aa70725c1d08b3fbb068ba4b221d.mp4", "p": "assets/a1bff9c908699213e7551da47147adbc.webp", "a": "Tu cocina pedía un uepa"},
+{"s": "assets/bed8447d78b3b1c6eb5a05372a88d224.mp4", "p": "assets/058ca2a30dec2b659ba6a69dc273d2a0.webp", "a": "Tu próximo uepa"}];
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { n: 1, m: 0, v: -1 }; }
+visor(id, D) {
+const s = this.state[id] || { o: D.map((_, i) => i), p: 0 }, F = D[s.o[0]], N = F.p.length, put = (v) => this.setState({ [id]: v });
+return { [id + 'Src']: F.p[s.p], [id + 'Alt']: F.t + (N > 1 ? ', pieza ' + (s.p + 1) + ' de ' + N : ''), [id + 'Varias']: N > 1, [id + 'Cuenta']: (s.p + 1) + '/' + N,
+[id + 'Antes']: () => put({ o: s.o, p: (s.p + N - 1) % N }), [id + 'Sigue']: () => put({ o: s.o, p: (s.p + 1) % N }),
+[id + 'Lista']: s.o.slice(1).map((x, j) => ({ src: D[x].m || D[x].p[0], a: 'Ver ' + D[x].t, ver: () => { const q = s.o.slice(); q[0] = x; q[j + 1] = s.o[0]; put({ o: q, p: 0 }); } })) };
+}
+vs = [];
+reel(i) { this.vs.forEach((n, j) => { if (n && j !== i) n.pause(); }); const n = this.vs[i]; if (!n) return; if (this.state.v === i) { n.pause(); this.setState({ v: -1 }); } else { n.muted = false; const p = n.play(); if (p) p.catch(() => this.setState({ v: -1 })); this.setState({ v: i }); } }
+renderVals() {
+return { tope: (n) => { if (n) this.n0 = n; }, subir: () => { if (this.n0) this.n0.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }, auto: (n) => { if (n && !n.dataset.ok) { n.dataset.ok = 1; n.muted = true; n.loop = true; n.playsInline = true; const p = n.play(); if (p) p.catch(() => {}); } },
+...this.visor('feed', FEED),
+niveles: NIV.map((n, i) => ({ ...n, on: i === this.state.n ? 'true' : 'false', ver: () => this.setState({ n: i }) })), nSrc: NIV[this.state.n].s, nAlt: NIV[this.state.n].a, nCls: this.state.n === 2 ? 'lleno' : '',
+msj: MSJ.map((m, i) => ({ n: m.n, sel: i === this.state.m ? 'true' : 'false', ver: () => this.setState({ m: i }) })), mSrc: MSJ[this.state.m].s, mAlt: MSJ[this.state.m].a,
+reels: REEL.map((v, i) => ({ src: v.s, poster: v.p, quieto: this.state.v !== i, a: (this.state.v === i ? 'Pausar ' : 'Ver ') + v.a, ref: (n) => { if (n) { this.vs[i] = n; n.onended = () => this.setState({ v: -1 }); } }, ver: () => this.reel(i) })) };
+}
+}
+</script>
+</body>
+</html>

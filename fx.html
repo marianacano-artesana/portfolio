@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.png">
+<meta name="description" content="Portafolio de Mariana Cano, diseñadora gráfica y directora de arte en Medellín.">
+
+<title>FX Design Group, identidad comunicacional por Mariana Cano</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;display=swap">
+<style>
+@font-face{font-family:"FX Ar";font-style:italic;font-weight:100 900;src:url("assets/e775e0676e3d9d7944c66ebc5616cc6e.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"FX Ar";font-style:normal;font-weight:100 900;src:url("assets/68acab88a8fb5e0b66a32722e23eaea3.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"FX Mo";font-style:normal;font-weight:100 900;src:url("assets/d3f01b12b4d64d596fa44d8cfe3c2cb8.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"FX DM";font-style:normal;font-weight:100 900;src:url("assets/c442d5f6004bf4a8ea5b43728e077fe2.woff2") format("woff2");font-display:swap}
+
+@font-face{font-family:"Bootzy TM";src:url("assets/914775959b881dc2445cf12e2f684a62.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"RK Newsreader";font-style:italic;font-weight:200 800;src:url("assets/62e2d0082bc6e09982d1dad23fbcf44a.woff2") format("woff2");font-display:swap}
+body{margin:0;font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif;color:#3b2a2c;background:#fff}
+a{color:#3b2a2c;text-decoration:none}a:hover{color:#c42b34}img,video{display:block;width:100%}
+.bz{font-family:"Bootzy TM","Inter Tight",sans-serif;font-weight:400;letter-spacing:.012em;word-spacing:-.06em;line-height:.95;margin:0}
+a:focus-visible,button:focus-visible{outline:3px solid #c42b34;outline-offset:4px}
+.nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 32px;padding:14px clamp(20px,5vw,72px)}
+.nav nav{display:flex;gap:0 clamp(20px,2.6vw,38px);flex-wrap:wrap;font-size:17px;font-weight:700}.nav nav a{padding:12px 0}
+.sec{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(64px,6vw,86px) clamp(20px,5vw,72px) 0}
+.h2{font-size:clamp(44px,5.6vw,80px)}.p{font-size:19px;line-height:1.5;margin:0;max-width:34em;text-wrap:pretty}
+.cab{display:flex;flex-wrap:wrap;gap:20px 64px;justify-content:space-between;align-items:flex-end;margin-bottom:32px}.cab .p{flex:0 1 520px;text-wrap:balance}
+.r{border-radius:6px;overflow:hidden}.cov{height:100%;object-fit:cover}
+.portada{position:relative;height:clamp(440px,43vw,620px);overflow:hidden;background:#1b120c}.portada>img{height:100%;object-fit:cover;object-position:60% 40%}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,18,6,.62),rgba(40,18,6,.28) 55%,rgba(40,18,6,0))}
+.portada div{position:absolute;z-index:1;left:clamp(20px,5vw,72px);bottom:clamp(28px,4vw,56px);width:min(640px,78%);color:#fff}.portada p{margin:22px 0 0;font-size:clamp(20px,2vw,28px);line-height:1.2;font-weight:500;letter-spacing:-.01em}
+.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:24px 40px;margin:56px 0 0;border-top:2px solid #3b2a2c;padding-top:22px}.ficha dt{font-size:15px;color:#6a5558;margin-bottom:6px}.ficha dd{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.dos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(40px,7vw,104px);align-items:start}
+.lista{list-style:none;margin:0;padding:0}.lista li{padding:17px 0;border-bottom:1px solid #d9cfcb;font-size:clamp(20px,1.9vw,26px);line-height:1.25;font-weight:600;letter-spacing:-.015em}.lista li:first-child{padding-top:0}
+.nexo{position:relative;margin-top:clamp(64px,6vw,86px);height:clamp(420px,34vw,490px);overflow:hidden;background:#180d08}.nexo>img{height:100%;object-fit:cover;object-position:70% 40%}
+.nexo div{position:absolute;inset:0;max-width:1440px;margin:0 auto;box-sizing:border-box;padding:0 clamp(20px,5vw,72px);display:flex;flex-direction:column;justify-content:center;color:#fff}
+.nexo::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,8,4,.82),rgba(18,8,4,.45) 50%,rgba(18,8,4,0) 80%);z-index:0}.nexo div{z-index:1}
+.nexo strong{font-weight:500;font-size:clamp(60px,9vw,128px);line-height:.86;letter-spacing:-.045em}.nexo em{font-family:"RK Newsreader",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.03em;display:block;margin-left:.62em}.nexo p{margin:32px 0 0;font-size:19px;line-height:1.5;max-width:27em}
+.taller{display:grid;grid-template-columns:minmax(0,2.62fr) minmax(0,1fr);gap:16px}.plano{position:relative;background:#f5f2ed;min-height:300px;display:flex;align-items:center}.plano svg{width:100%;display:block}
+.plano button{position:absolute;right:20px;bottom:20px}.btn{font:600 17px/1 "Inter Tight",sans-serif;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid #3b2a2c;background:none;color:#3b2a2c;cursor:pointer;display:inline-flex;align-items:center;transition:background .2s,color .2s}.btn:hover{background:#3b2a2c;color:#fff}
+.guia path{stroke:#fc5b1f;stroke-opacity:.42;stroke-width:1;fill:none;stroke-dasharray:1}.traz path{fill:none;stroke:#212121;stroke-width:1.6;stroke-dasharray:1}.nod rect{fill:#fff;stroke:#212121;stroke-width:1.2}
+.traz,.nod{opacity:0}.arma .guia path{animation:rkd 1s ease-out both}.arma .traz{animation:rkv 4.6s linear both}.arma .traz path{animation:rkd 2s .5s cubic-bezier(.5,0,.2,1) both}.arma .nod{animation:rkn 4.6s linear both}
+.arma .rell path,.arma .rell image{animation:rkf 1s 3.1s cubic-bezier(.2,.7,.2,1) both}.arma .rell .k{animation-delay:3.5s}
+@keyframes rkd{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes rkf{from{opacity:0}to{opacity:1}}@keyframes rkv{0%,80%{opacity:1}100%{opacity:0}}@keyframes rkn{0%,42%{opacity:0}50%,72%{opacity:1}92%,100%{opacity:0}}
+.vers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}.vers div{height:148px;display:flex;align-items:center;justify-content:center}.vers svg{width:56%}.vers img{height:88px;width:auto}
+.paleta{display:flex;height:236px}.paleta button{flex:var(--n) 1 0;min-width:0;border:0;background:var(--c);color:var(--t);font:inherit;text-align:left;padding:22px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:flex-grow .5s cubic-bezier(.3,.9,.3,1)}.paleta button:hover{flex-grow:calc(var(--n) + 9)}.paleta b{font-size:clamp(26px,3vw,44px);letter-spacing:-.04em;line-height:1}.paleta button>span{font-size:17px;line-height:1.35;font-weight:600}.paleta small{font-size:16px;font-weight:400;display:block}
+.par{display:grid;grid-template-columns:1fr 1fr .72fr;gap:16px}
+.gestos{display:flex;flex-direction:column;justify-content:space-between;padding-left:28px;font-size:18px;font-weight:600}.gestos>div{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center}.gestos i{display:flex;align-items:center;justify-content:center}.gestos svg{height:46px;width:auto}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}.tab{font:600 18px/1.1 "Inter Tight",sans-serif;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid #3b2a2c;background:#fff;color:#3b2a2c;cursor:pointer}.tab[aria-selected=true]{background:#3b2a2c;color:#fff}
+.sist{display:flex;flex-wrap:wrap;gap:20px 64px;justify-content:space-between;margin-bottom:28px}.sist .p{flex:1 1 420px}.mues{display:flex;gap:8px;flex:0 1 420px}.mues span{flex:1;height:44px;border-radius:4px}
+.cuatro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.cuatro div{background:#efece6}.cuatro img{height:100%;object-fit:cover;animation:rkf .5s both}
+.apl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}.apl>*{border-radius:6px;overflow:hidden}.apl>*{position:relative}.apl span{position:absolute;inset:0}.apl img{height:100%;object-fit:cover}
+.web{display:grid;grid-template-columns:1.72fr 1fr;gap:16px;align-items:stretch}.web div{background:#f0efeb;display:flex;align-items:center}
+.inicio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7.4fr);gap:40px clamp(32px,4.4vw,64px);align-items:center}.inicio .tabs{margin-bottom:20px}.inicio .tab{font-size:16px;min-height:44px;padding:0 17px}.inicio .mues{max-width:340px}.inicio .mues span{height:32px}.inicio .cuatro{gap:12px}
+.feed{display:grid;grid-template-columns:472fr 809fr;gap:15px;align-items:start}.pieza{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#212121}.pieza img{height:100%;object-fit:cover}
+.pasos{position:absolute;left:43.5%;bottom:12px;display:flex;align-items:center;gap:2px;background:#fff;border-radius:999px;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}.pasos button{width:44px;height:44px;border:0;border-radius:50%;background:none;cursor:pointer;display:grid;place-items:center;color:#3b2a2c}.pasos button:hover{background:#3b2a2c;color:#fff}.pasos svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rejilla{display:grid;grid-template-columns:repeat(var(--k,5),minmax(0,1fr));gap:15px}.rejilla button{padding:0;border:0;background:#eee;aspect-ratio:4/5;border-radius:4px;overflow:hidden;cursor:pointer}.rejilla img{height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.rejilla button:hover img{transform:scale(1.06)}
+.sig{display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;align-items:flex-end;padding-bottom:clamp(72px,7vw,104px)}
+@media (max-width:800px){.inicio,.feed,.dos,.taller,.par,.web{grid-template-columns:minmax(0,1fr)}.vers{grid-template-columns:1fr 1fr}.cuatro{grid-template-columns:1fr 1fr}.taller>video{aspect-ratio:4/5}.gestos{gap:22px;padding:16px 0 0}.apl>*{grid-column:span 12!important;grid-row:auto!important;aspect-ratio:4/3}.apl>:nth-child(n+5){grid-column:span 6!important;aspect-ratio:3/4!important}.plano{padding-bottom:64px}
+.paleta{flex-direction:column;height:560px}.nexo{height:560px}.nexo::before{background:rgba(18,8,4,.58)}.inicio .tab{width:auto}.rejilla{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+.fin{display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;align-items:center;padding-top:clamp(72px,7vw,104px);padding-bottom:clamp(72px,7vw,104px)}.fin div{display:flex;flex-wrap:wrap;gap:12px}.btn.r{overflow:visible;background:#c42b34;border-color:#c42b34;color:#fff;border-radius:999px}.btn.r:hover{background:#3b2a2c;border-color:#3b2a2c}.btn svg{width:18px;margin-right:9px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.vis{display:grid;gap:15px;align-items:start}.vis .pieza{background:#eee}
+.paneles{display:flex;height:clamp(460px,40vw,580px);gap:6px}.paneles button{flex:1 1 0;min-width:0;position:relative;border:0;padding:0;overflow:hidden;cursor:pointer;background:#222;transition:flex-grow .6s cubic-bezier(.2,.9,.25,1)}.paneles button:hover,.paneles button:focus-visible{flex-grow:1.9}.paneles img{position:absolute;inset:0;height:100%;object-fit:cover}.paneles span{position:absolute;left:0;right:0;bottom:0;padding:80px 22px 22px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.72));color:#fff;text-align:left;font:700 clamp(20px,1.75vw,25px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em}.paneles small{display:block;font-size:16px;font-weight:500;letter-spacing:0;margin-top:5px}
+.camp .cab{margin-bottom:28px}.mes{font-size:18px;font-weight:600;margin:0 0 10px;color:#6a5558}.fila{display:grid;gap:16px;margin-top:16px}.fila .r{aspect-ratio:1}.fila img{height:100%;object-fit:cover}.k4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.dueto{display:grid;grid-template-columns:minmax(0,1fr) 265px;gap:16px;height:471px;margin-bottom:16px}.dueto img,.dueto video{height:100%;object-fit:cover;object-position:0 50%}
+@media (max-width:800px){.rejilla.m4{grid-template-columns:repeat(4,minmax(0,1fr))}.vis{grid-template-columns:minmax(0,1fr)!important}.k4{grid-template-columns:1fr 1fr}.paneles{flex-direction:column;height:640px}.dueto{grid-template-columns:minmax(0,1fr);height:auto}.dueto .r{aspect-ratio:1.5}.dueto .v{aspect-ratio:9/16}}
+.tienda{display:grid;grid-template-columns:minmax(0,1fr) 262px 262px;gap:20px;height:620px}.marco{border-radius:14px;overflow:hidden;box-shadow:0 0 0 2px #281a32;overflow-y:auto;scrollbar-width:thin;background:#faf8f4}.marco.tel{border-radius:30px;box-shadow:0 0 0 7px #281a32;margin:7px}
+@media (max-width:800px){.tienda{height:auto}.marco{height:460px}.marco.tel{height:560px;width:270px;margin:7px auto}}
+.fxp{background:#0e1424}.fxp>img{object-position:70% 50%}.fxp::after{background:linear-gradient(90deg,rgba(14,20,36,.94),rgba(14,20,36,.62) 42%,rgba(14,20,36,0) 78%)!important}.portada.fxp p{font:italic 800 clamp(34px,4.4vw,64px)/1.02 "FX Ar",sans-serif;letter-spacing:-.025em;color:#f3f0e8}.portada.fxp p span{color:#d7ef45;display:block}.portada.fxp b{font-weight:inherit;white-space:nowrap}
+.orb{position:absolute;z-index:1;pointer-events:none;overflow:visible}.orb ellipse{fill:none;stroke:#d7ef45;stroke-width:3;vector-effect:non-scaling-stroke}.orb{animation:orb 1.8s cubic-bezier(.6,0,.2,1) both}@keyframes orb{from{clip-path:inset(-10% 110% -10% -10%)}to{clip-path:inset(-10%)}}
+.par2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.par2 div{background:#f3f0e8;color:#0e1424;border-radius:14px;padding:28px 30px}.par2 div+div{background:#0e1424;color:#f3f0e8}.par2 h3{margin:0 0 16px;font:italic 800 26px/1.1 "FX Ar",sans-serif;letter-spacing:-.02em}.par2 div+div h3{color:#d7ef45}.par2 ul{margin:0;padding:0;list-style:none;font-size:18px;line-height:1.4}.par2 li{padding:11px 0;border-top:1px solid rgba(120,125,140,.4)}
+.luz{position:relative;margin-top:clamp(64px,6vw,86px);height:clamp(560px,50vw,720px);background:#05070d;overflow:hidden;color:#f3f0e8}.luz>img{position:absolute;inset:0;height:100%;object-fit:cover;filter:brightness(.1) saturate(.25);transition:filter .5s}.luz.si>img{filter:none;animation:prende 1s steps(1) both}@keyframes prende{0%{filter:brightness(.1) saturate(.25)}12%{filter:brightness(.8)}18%{filter:brightness(.15)}34%{filter:brightness(1.15)}40%{filter:brightness(.4)}58%{filter:brightness(1.1)}100%{filter:none}}.luz::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,7,13,.9),rgba(5,7,13,.45) 42%,rgba(5,7,13,0) 70%);pointer-events:none}.luz .in{position:absolute;z-index:2;left:0;right:0;bottom:0;max-width:1440px;margin:0 auto;box-sizing:border-box;padding:0 clamp(20px,5vw,72px) clamp(32px,4.4vw,60px);display:flex;flex-wrap:wrap;gap:24px 48px;align-items:flex-end;justify-content:space-between}.luz h2{margin:0;font:italic 800 clamp(42px,6.4vw,94px)/.98 "FX Ar",sans-serif;letter-spacing:-.035em;max-width:9.5em}.luz h2 span{transition:color .4s .5s;color:#5d6475}.luz.si h2 span{color:#d7ef45}.luz p{margin:18px 0 0;font-size:19px;line-height:1.45;max-width:31em}.sw{display:inline-flex;align-items:center;gap:16px;border:0;background:none;color:#f3f0e8;font:700 19px/1.2 "Inter Tight",sans-serif;cursor:pointer;padding:8px 0;min-height:56px}.sw i{width:92px;height:50px;border-radius:99px;background:#2a3145;position:relative;transition:background .25s}.sw i::after{content:"";position:absolute;left:6px;top:6px;width:38px;height:38px;border-radius:50%;background:#f3f0e8;transition:transform .25s}.luz.si .sw i{background:#d7ef45}.luz.si .sw i::after{transform:translateX(42px);background:#0e1424}.sw:focus-visible{outline:3px solid #d7ef45;outline-offset:6px}
+.logos{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}.logos div{border-radius:14px;display:grid;place-items:center;height:180px}.logos div:first-child{grid-column:span 12;height:290px;background:#f3f0e8;position:relative}.logos div:nth-child(n+2){grid-column:span 3}.logos div:nth-child(2){grid-column:span 6}
+.prop{display:flex;gap:16px;height:220px}.prop div{border-radius:14px;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;font-size:17px;line-height:1.35;min-width:0}.prop b{font:italic 800 26px/1.1 "FX Ar",sans-serif;letter-spacing:-.02em}
+.voz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}.voz div{background:#0e1424;color:#f3f0e8;border-radius:14px;padding:26px 28px;font-size:17px;line-height:1.4}.voz span{display:block;font-size:104px;line-height:1.05;margin-bottom:26px}.voz b{display:block;font-size:24px;color:#d7ef45;margin-bottom:6px}
+.trio{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio .r{aspect-ratio:1.18}.trio img{height:100%;object-fit:cover}.trio3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px;font-size:18px;line-height:1.4}.trio3 strong{display:block;font-size:20px}
+.rasga{position:relative;aspect-ratio:2.1;border-radius:6px;overflow:hidden;background:#0e1424;touch-action:pan-y}.rasga img{position:absolute;inset:0;height:100%;object-fit:cover}.rasga .filo{position:absolute;inset:0;background:#fff}.rasga input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:3}.rasga .asa{position:absolute;z-index:2;top:50%;width:60px;height:60px;margin:-30px;border-radius:50%;background:#d7ef45;display:grid;place-items:center;pointer-events:none;box-shadow:0 2px 14px rgba(5,7,13,.4)}.rasga .asa svg{width:30px;fill:none;stroke:#0e1424;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.rasga input:focus-visible~.asa{outline:3px solid #fff;outline-offset:3px}
+.bans{display:grid;grid-template-columns:1fr 1fr;gap:16px}.bans .r:first-child{grid-column:span 2}
+.tienda.fx .marco{box-shadow:0 0 0 2px #0e1424;background:#f3f0e8}.tienda.fx{grid-template-columns:minmax(0,1fr) 286px;height:540px}.tienda.fx .marco.tel{box-shadow:0 0 0 7px #0e1424}
+.aire{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px clamp(40px,6vw,88px);align-items:start}.perf{display:flex;gap:18px;align-items:center;margin:32px 0 28px;font-size:18px;line-height:1.4}.perf i{flex:none;width:86px;height:86px;border-radius:50%;background:#0e1424;box-shadow:0 0 0 4px #fff,0 0 0 8px #d7ef45;margin:8px;display:grid;place-items:center}.lee{display:grid;gap:10px}.lee button{text-align:left;border:2px solid #0e1424;border-radius:14px;background:#fff;color:#0e1424;padding:18px 22px;cursor:pointer;font:500 17px/1.4 "Inter Tight",sans-serif}.lee strong{display:block;font:italic 800 23px/1.1 "FX Ar",sans-serif;margin-bottom:6px}.lee button[aria-pressed=true]{background:#d7ef45;border-color:#d7ef45}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;container-type:inline-size}.post{position:relative;aspect-ratio:.8;overflow:hidden;transition:opacity .35s,transform .35s;background:#f3f0e8;color:#0e1424}.post.no{opacity:.16}.post img{height:100%;object-fit:cover}.post p{position:absolute;left:8%;right:5%;bottom:8%;margin:0;font:italic 800 5cqw/1.04 "FX Ar",sans-serif;letter-spacing:-.025em}.post small{position:absolute;left:8%;top:7%;font:500 max(11px,2cqw)/1.3 "FX Mo",monospace}
+@media (max-width:800px){.par2,.aire,.voz,.tienda.fx{grid-template-columns:minmax(0,1fr)}.tienda.fx{height:auto}.logos div:first-child{height:200px}.logos div:nth-child(n+2){grid-column:span 6;height:150px}.logos div:nth-child(2){grid-column:span 12}.prop{flex-direction:column;height:auto}.prop div{min-height:110px;flex:none!important}.trio,.trio3{gap:8px}.trio3{grid-template-columns:minmax(0,1fr);gap:14px}.trio .r{aspect-ratio:.8}.rasga{aspect-ratio:1.2}.bans{grid-template-columns:minmax(0,1fr)}.bans .r{grid-column:auto!important}.bans .r:first-child{aspect-ratio:2.35}.bans .r:first-child img{height:100%;object-fit:cover;object-position:0 50%}.voz span{font-size:72px;margin-bottom:12px}.portada.fxp{height:520px}.fxp::after{background:linear-gradient(0deg,rgba(14,20,36,.96) 12%,rgba(14,20,36,.25) 75%)!important}.fxp .orb{height:38%!important;top:8%!important;width:80%!important}}
+</style>
+</helmet>
+<div style="width:100%;overflow:hidden">
+<header class="nav" ref="{{tope}}"><a class="bz" href="index.html" style="font-size:26px">MARIANA´S<br>PORTFOLIO</a>
+<nav><a href="proyectos.html">Proyectos</a><a href="lab-ia.html">Lab IA</a><a href="sobre-mi.html">Sobre mí y contacto</a></nav></header>
+<section class="portada fxp"><img src="assets/bfbb4d8c7573e1b910b254f373a9f04d.webp" alt="Entrada de Spaceport KSC, proyecto construido por FX Design Group" loading="lazy"><svg class="orb" style="right:3%;top:14%;width:52%;height:66%" viewBox="0 0 400 220" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="200" cy="110" rx="192" ry="72" transform="rotate(-13 200 110)"/></svg>
+<div><img src="assets/76cf621d3a1a86123129c4267d99ff16.webp" alt="FX Design Group, On-Air and In-Person" style="width:min(330px,80%);display:block"><p>On-Air &amp; <b>In-Person.</b> <span>Under one roof.</span></p></div></section>
+
+<section class="sec">
+<div class="dos"><h1 class="bz h2">cuarenta años<br>al aire</h1>
+<p class="p" style="font-size:clamp(20px,1.7vw,24px)">FX Design Group diseña, ilumina y fabrica sets de televisión, stands e interiores en Orlando desde 1986. La marca ya existía y tenía mucho a favor. En RCKT armamos su propuesta de refresh: la estrategia, el sistema visual y un ensayo de cómo se vería en banners, web e Instagram.</p></div>
+<dl class="ficha"><div><dt>Cliente</dt><dd>FX Design Group</dd></div><div><dt>Año</dt><dd>2026</dd></div><div><dt>Mi rol</dt><dd>Dirección de arte y diseño, en RCKT</dd></div><div><dt>Entregables</dt><dd>Propuesta de refresh: estrategia, sistema visual, banners, web e Instagram</dd></div></dl>
+</section>
+
+<section class="sec dos">
+<div><h2 class="bz h2">el reto</h2><p class="p" style="margin-top:24px">Mucho que potenciar y poco que cambiar. FX ya tenía lo que sus rivales salieron a buscar: premios, taller propio y dos mundos bajo un mismo techo. Le faltaba contarlo.</p></div>
+<div class="par2"><div><h3>Se queda</h3><ul><li>Un logo con 40 años de historia</li><li>La firma On-Air and In-Person</li><li>La fotografía de sus proyectos</li><li>El taller y los premios</li></ul></div><div><h3>Se potencia</h3><ul><li>Dos paletas que no se hablaban</li><li>Premios y clientes sin nombrar</li><li>Un marco de aniversario que tapaba el trabajo</li><li>Una web de plantilla</li></ul></div></div>
+</section>
+
+<section class="{{luzCls}}"><img src="assets/98d7fed2f0fa6c24bea4d5be8532de98.webp" alt="Sala de Spaceport KSC con el techo de hexágonos y luz de colores" loading="lazy"><sc-if value="{{luz}}"><svg class="orb" style="left:26%;top:3%;width:48%;height:44%" viewBox="0 0 400 220" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="200" cy="110" rx="192" ry="72" transform="rotate(-13 200 110)"/></svg></sc-if>
+<div class="in"><div><h2>Built for the moment <span>the lights come on.</span></h2><p>Quien contrata un set o un stand se juega su imagen en un momento que no se repite. Cuando se encienden las luces, no hay segunda toma.</p></div><button type="button" class="sw" role="switch" aria-checked="{{luzSi}}" onClick="{{prender}}"><i></i>{{luzTxt}}</button></div></section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">el logo no se toca</h2><p class="p">Se le da aire. Pasa de azul marino a tinta, vive sobre marfil, azul o lima, y la órbita se suelta para cruzar fotos y unir proyectos.</p></div>
+<div class="logos"><div><img src="assets/8a161386f9a3f57b5d39df58f0e22b64.webp" alt="Logo de FX Design Group en tinta sobre marfil" style="width:min(560px,78%)"></div><div style="background:#0e1424"><img src="assets/990d891772e746ab513955237ec75a72.webp" alt="Logo horizontal en marfil sobre tinta" style="width:72%"></div><div style="background:#355bff"><img src="assets/7e9a5667da0d960c6bf7033ce9d04c31.webp" alt="Símbolo FX en marfil sobre azul" style="width:min(170px,60%)"></div><div style="background:#d7ef45"><img src="assets/d60df073c65f27826cce7b110728b089.webp" alt="Símbolo FX en tinta sobre lima" style="width:min(170px,60%)"></div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">cuatro colores, tres voces</h2><p class="p">Cada color ocupa aquí el espacio que ocupa en la marca. La lima es la señal de “al aire”: entra poco y se nota mucho.</p></div>
+<div class="prop"><div style="flex:4;background:#f3f0e8;color:#0e1424"><b>Marfil</b><span>#F3F0E8<br>El papel donde respira el proyecto</span></div><div style="flex:4;background:#0e1424;color:#f3f0e8"><b>Tinta</b><span>#0E1424<br>El estudio a oscuras</span></div><div style="flex:2.7;background:#355bff;color:#fff"><b>Azul</b><span>#355BFF<br>El del logo, encendido</span></div><div style="flex:2;background:#d7ef45;color:#0e1424"><b>Lima</b><span>#D7EF45<br>Solo acentos</span></div></div>
+<div class="voz"><div><span style="font-family:'FX Ar';font-style:italic;font-weight:800">Aa</span><b style="font-family:'FX Ar';font-style:italic;font-weight:800">Archivo</b>Titulares en itálica, como la FX del logo</div><div><span style="font-family:'FX DM'">Aa</span><b style="font-family:'FX DM'">DM Sans</b>Textos claros para casos, fichas y web</div><div><span style="font-family:'FX Mo'">Aa</span><b style="font-family:'FX Mo';font-weight:500">JetBrains Mono</b>Rótulos de backstage: cotas, créditos y lugar</div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">proyecto, taller y plano</h2><p class="p">Tres tipos de imagen cuentan todo lo que pasa antes de que se enciendan las luces. La órbita las une.</p></div>
+<div class="trio"><div class="r"><img src="assets/03877b24747b743d1ba418db1d97e6c2.webp" alt="Stand de Polite Society a color" loading="lazy"></div><div class="r"><img src="assets/0319baaabd00f38f8d3b696aba38a58d.webp" alt="Luz robótica en blanco y negro" loading="lazy"></div><div class="r"><img src="assets/a488214e517d4dd273d94dccf65a6f59.webp" alt="Plano a lápiz" loading="lazy"></div><svg class="orb" style="left:10%;top:6%;width:80%;height:88%" viewBox="0 0 400 220" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="200" cy="110" rx="192" ry="72" transform="rotate(-13 200 110)"/></svg></div>
+<div class="trio3"><div><strong>Proyecto</strong>A color y sin marcos. Manda la luz de la pieza.</div><div><strong>Backstage</strong>Taller, montaje y equipo en blanco y negro.</div><div><strong>Plano</strong>El origen de cada pieza, a lápiz.</div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">del plano al espacio</h2><p class="p">El papel se rasga y el plano se vuelve proyecto. En una imagen, lo que FX hace distinto: diseña y fabrica. Arrastra para rasgarlo.</p></div>
+<div class="rasga"><img src="assets/bfbb4d8c7573e1b910b254f373a9f04d.webp" alt="Spaceport KSC terminado" loading="lazy"><div class="filo" style="clip-path:{{filo}}"></div><img src="assets/a488214e517d4dd273d94dccf65a6f59.webp" alt="Plano a lápiz" style="clip-path:{{papel}}"><input type="range" min="6" max="94" step="0.5" value="{{rx}}" onInput="{{rasgar}}" aria-label="Rasgar el papel"><span class="asa" style="left:{{rx}}%"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></span></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">sus fotos, con otra luz</h2><p class="p">Las mismas fotos de sus proyectos reales, con el sistema nuevo encima.</p></div>
+<div class="bans"><div class="r"><img src="assets/67093114805e69439981e05c77ed3190.webp" alt="Banner Built for the moment the lights come on, con el stand de SD Pro" loading="lazy"></div><div class="r"><img src="assets/0dec7fea7f2c1d185243782a89fea64d.webp" alt="Banner Your newsroom, ready for air, con el set de Queen City News" loading="lazy"></div><div class="r"><img src="assets/0cde78b8293085871419448d1c4c6b51.webp" alt="Banner Your brand, center stage, con el stand de BBVA" loading="lazy"></div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">una home que se enciende</h2><p class="p">La propuesta lleva de una vez a los dos mundos, On-Air e In-Person, y pone premios y proyectos al frente. Desliza dentro de la pantalla.</p></div>
+<div class="tienda fx"><div class="marco" tabindex="0" role="region" aria-label="Home de FX Design Group en computador"><img src="assets/db65accdf0916fb268c1646b2d5a4992.webp" alt="Diseño de la home de FX Design Group" loading="lazy"></div><div class="marco tel" tabindex="0" role="region" aria-label="Home de FX Design Group en celular"><img src="assets/3fc62bf43461ec248fa6d51e065ed1b1.webp" alt="Home de FX Design Group en celular" loading="lazy"></div></div>
+</section>
+
+<section class="sec aire">
+<div><h2 class="bz h2">el feed, como un programa al aire</h2><div class="perf"><i><img src="assets/7e9a5667da0d960c6bf7033ce9d04c31.webp" alt="Símbolo FX" style="width:56px"></i><span>El avatar lleva un anillo lima de “al aire” y los 40 años se celebran en una sola pieza, no en todas.</span></div>
+<div class="lee"><sc-for list="{{lee}}" as="n"><button type="button" aria-pressed="{{n.on}}" onClick="{{n.ver}}"><strong>{{n.t}}</strong>{{n.d}}</button></sc-for></div></div>
+<div class="posts"><div class="{{po_p}}"><img src="assets/bfbb4d8c7573e1b910b254f373a9f04d.webp" alt="Spaceport KSC" loading="lazy"><svg class="orb" style="left:8%;top:34%;width:84%;height:30%" viewBox="0 0 400 220" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="200" cy="110" rx="192" ry="72" transform="rotate(-13 200 110)"/></svg></div><div class="{{po_m}}" style="background:#355bff;color:#f3f0e8"><small style=color:#d7ef45>On air</small><p>Ready. Set. Live.</p></div><div class="{{po_p}}"><img src="assets/03877b24747b743d1ba418db1d97e6c2.webp" alt="Stand de Polite Society" loading="lazy"></div><div class="{{po_b}}"><img src="assets/0319baaabd00f38f8d3b696aba38a58d.webp" alt="Luz robótica en una estructura, en blanco y negro" loading="lazy"><small style=color:#d7ef45>Backstage</small></div><div class="{{po_m}}" style="background:#d7ef45;color:#0e1424"><small>Years on air and in person, ’86–’26</small><p style="font-size:15cqw">40</p></div><div class="{{po_p}}"><img src="assets/fee04f8b223d6d8c181f786882a4157f.webp" alt="Set de Queen City News" loading="lazy"></div><div class="{{po_b}}"><img src="assets/f0370392c5b04b8ac28db3169d94115f.webp" alt="Plano que se rasga y deja ver el proyecto" loading="lazy"></div><div class="{{po_m}}" style="background:#0e1424;color:#f3f0e8"><small style=color:#d7ef45>Case 01</small><p>From sketch to showfloor.</p></div><div class="{{po_p}}"><img src="assets/6902b8c573328c2381c2c29b31f717df.webp" alt="Stand de Ansaldo STS e Hitachi" loading="lazy"></div><div class="{{po_p}}"><img src="assets/29066c7e3ea068c1d4e2993f7efc1138.webp" alt="Stand de BBVA" loading="lazy"></div><div class="{{po_m}}" style="background:#f3f0e8;color:#0e1424"><small>Current RMS</small><p style="font-size:3.5cqw;line-height:1.12">“It definitely stood out and reflected our brand well.”</p></div><div class="{{po_p}}"><img src="assets/23a849e1245aef2195d8389a8696bb12.webp" alt="Stand de SD Pro" loading="lazy"></div></div>
+</section>
+<section class="sec fin"><h2 class="bz h2">sigue explorando</h2>
+<div><a class="btn r" href="proyectos.html">Volver al archivo creativo</a><a class="btn" href="index.html">Volver al inicio</a><button type="button" class="btn" onClick="{{subir}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7"/></svg>Volver arriba</button></div></section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 7998}}'>
+const LEE = [{"k": "p", "t": "Proyecto", "d": "Foto limpia y a color. La marca del cliente queda intacta."},
+{"k": "m", "t": "Voz de marca", "d": "La columna del centro lleva los mensajes y da ritmo."},
+{"k": "b", "t": "Backstage", "d": "Taller, montaje y papel rasgado: FX también fabrica."}];
+const DI = [0, 1.6, .5, 2.2, 1, 2.8, 1.5, 3.4, 2, 1.1, 2.7, 1.9, 3.3, 2.2, 3.9, 2.9, 4.4, 3.1, 4.9, 3.8, 5.2, 4.4, 5.9, 4.8, 6.1];
+const rasgo = (x, e) => 'polygon(0 0,' + DI.map((d, i) => (x + 3 - d + (e ? 1 + (i * 7 % 5) * .16 : 0)).toFixed(2) + '% ' + (i / (DI.length - 1) * 100).toFixed(1) + '%').join(',') + ',0 100%)';
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { l: false, x: 42, f: '' }; }
+visor(id, D) {
+const s = this.state[id] || { o: D.map((_, i) => i), p: 0 }, F = D[s.o[0]], N = F.p.length, put = (v) => this.setState({ [id]: v });
+return { [id + 'Src']: F.p[s.p], [id + 'Alt']: F.t + (N > 1 ? ', pieza ' + (s.p + 1) + ' de ' + N : ''), [id + 'Varias']: N > 1, [id + 'Cuenta']: (s.p + 1) + '/' + N,
+[id + 'Antes']: () => put({ o: s.o, p: (s.p + N - 1) % N }), [id + 'Sigue']: () => put({ o: s.o, p: (s.p + 1) % N }),
+[id + 'Lista']: s.o.slice(1).map((x, j) => ({ src: D[x].m || D[x].p[0], a: 'Ver ' + D[x].t, ver: () => { const q = s.o.slice(); q[0] = x; q[j + 1] = s.o[0]; put({ o: q, p: 0 }); } })) };
+}
+pc(k) { return 'post' + (this.state.f && this.state.f !== k ? ' no' : ''); }
+renderVals() {
+return { tope: (n) => { if (n) this.n0 = n; }, subir: () => { if (this.n0) this.n0.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }, auto: (n) => { if (n && !n.dataset.ok) { n.dataset.ok = 1; n.muted = true; n.loop = true; n.playsInline = true; const p = n.play(); if (p) p.catch(() => {}); } },
+luz: this.state.l, luzSi: this.state.l ? 'true' : 'false', luzCls: this.state.l ? 'luz si' : 'luz', luzTxt: this.state.l ? 'Apagar' : 'Enciende las luces', prender: () => this.setState({ l: !this.state.l }),
+rx: this.state.x, rasgar: (e) => this.setState({ x: +e.target.value }), papel: rasgo(this.state.x, 0), filo: rasgo(this.state.x, 1),
+lee: LEE.map((n) => ({ ...n, on: n.k === this.state.f ? 'true' : 'false', ver: () => this.setState({ f: this.state.f === n.k ? '' : n.k }) })),
+po_p: this.pc('p'), po_m: this.pc('m'), po_b: this.pc('b') };
+}
+}
+</script>
+</body>
+</html>

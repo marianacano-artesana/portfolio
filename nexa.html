@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.png">
+<meta name="description" content="Portafolio de Mariana Cano, diseñadora gráfica y directora de arte en Medellín.">
+
+<title>Nexa, marca y catálogo por Mariana Cano</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&amp;family=Oswald:wght@700&amp;family=Bebas+Neue&amp;family=Barlow:wght@400;500;600&amp;display=swap">
+<style>
+@font-face{font-family:"Bootzy TM";src:url("assets/914775959b881dc2445cf12e2f684a62.ttf") format("truetype");font-display:swap}
+body{margin:0;font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif;color:#3b2a2c;background:#fff}
+a{color:#3b2a2c;text-decoration:none}a:hover{color:#c42b34}img{display:block;width:100%}
+.bz{font-family:"Bootzy TM","Inter Tight",sans-serif;font-weight:400;letter-spacing:.012em;word-spacing:-.06em;line-height:.95;margin:0}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #c42b34;outline-offset:4px}
+.nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 32px;padding:14px clamp(20px,5vw,72px)}
+.nav nav{display:flex;gap:0 clamp(20px,2.6vw,38px);flex-wrap:wrap;font-size:17px;font-weight:700}.nav nav a{padding:12px 0}
+.sec{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(64px,6vw,86px) clamp(20px,5vw,72px) 0}
+.h2{font-size:clamp(44px,5.6vw,80px)}.p{font-size:19px;line-height:1.5;margin:0;max-width:34em;text-wrap:pretty}
+.cab{display:flex;flex-wrap:wrap;gap:20px 64px;justify-content:space-between;align-items:flex-end;margin-bottom:32px}.cab .p{flex:0 1 520px;text-wrap:balance}
+.r{border-radius:6px;overflow:hidden}
+.portada{position:relative;height:clamp(440px,43vw,620px);overflow:hidden}.portada>img{height:100%;object-fit:cover}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--sh) ,rgba(0,0,0,.18) 58%,rgba(0,0,0,0))}
+.portada div{position:absolute;z-index:1;left:clamp(20px,5vw,72px);bottom:clamp(28px,4vw,56px);width:min(640px,80%);color:#fff}.portada p{margin:22px 0 0;font-size:clamp(20px,2vw,28px);line-height:1.2;font-weight:500;letter-spacing:-.01em;max-width:21em}
+.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:24px 40px;margin:56px 0 0;border-top:2px solid #3b2a2c;padding-top:22px}.ficha dt{font-size:15px;color:#6a5558;margin-bottom:6px}.ficha dd{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.dos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(40px,7vw,104px);align-items:start}
+.btn{font:600 17px/1 "Inter Tight",sans-serif;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid #3b2a2c;background:none;color:#3b2a2c;cursor:pointer;display:inline-flex;align-items:center;transition:background .2s,color .2s}.btn:hover{background:#3b2a2c;color:#fff}
+.btn svg{width:18px;margin-right:9px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.btn.r{overflow:visible;background:#c42b34;border-color:#c42b34;color:#fff}.btn.r:hover{background:#3b2a2c;border-color:#3b2a2c}
+.fin{display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;align-items:center;padding-top:clamp(72px,7vw,104px);padding-bottom:clamp(72px,7vw,104px)}.fin div{display:flex;flex-wrap:wrap;gap:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}.tab{font:600 17px/1.1 "Inter Tight",sans-serif;min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--k,#3b2a2c);background:#fff;color:var(--k,#3b2a2c);cursor:pointer}.tab[aria-selected=true]{background:var(--k,#3b2a2c);color:#fff}
+.paleta{display:flex;height:236px;border-radius:6px;overflow:hidden}.paleta button{flex:var(--n) 1 0;min-width:0;border:0;background:var(--c);color:var(--t);font:inherit;text-align:left;padding:22px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:flex-grow .5s cubic-bezier(.3,.9,.3,1)}.paleta button:hover,.paleta button:focus-visible{flex-grow:calc(var(--n) + 7)}.paleta b{font-size:clamp(22px,2.4vw,34px);letter-spacing:-.03em;line-height:1}.paleta span{font-size:17px;line-height:1.35;font-weight:600}.paleta small{font-size:16px;font-weight:400;display:block}
+.lam{border-radius:6px;overflow:hidden;background:#f3f3f1}.lam img{animation:fa .45s both}@keyframes fa{from{opacity:0}to{opacity:1}}
+.paneles{display:flex;height:clamp(440px,38vw,560px);gap:6px}.paneles button{flex:1 1 0;min-width:0;position:relative;border:0;padding:0;overflow:hidden;cursor:pointer;background:#111;border-radius:6px;transition:flex-grow .6s cubic-bezier(.2,.9,.25,1)}.paneles button:hover,.paneles button:focus-visible{flex-grow:2.2}.paneles img{position:absolute;inset:0;height:100%;object-fit:cover}.paneles span{position:absolute;left:0;right:0;bottom:0;padding:80px 22px 22px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.72));color:#fff;text-align:left;font:700 clamp(19px,1.7vw,24px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em}.paneles small{display:block;font-size:16px;font-weight:500;letter-spacing:0;margin-top:5px}
+.antes{position:relative;aspect-ratio:16/8;border-radius:6px;overflow:hidden;user-select:none}.antes>div{position:absolute;inset:0}.antes>div img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(56%,620px);height:auto}.antes>div img.alto{width:auto;height:64%}
+.antes input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}.antes .asa{position:absolute;top:0;bottom:0;width:3px;background:#fff;transform:translateX(-50%);pointer-events:none}.antes .asa i{position:absolute;top:50%;left:50%;width:50px;height:50px;margin:-25px;border-radius:50%;background:#fff;display:grid;place-items:center}.antes .asa svg{width:22px;fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.antes em{position:absolute;top:18px;font:600 16px/1 "Inter Tight",sans-serif;font-style:normal;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.92);color:#222;pointer-events:none}
+@media (max-width:800px){.dos{grid-template-columns:minmax(0,1fr)}.paleta{flex-direction:column;height:520px}.paneles{flex-direction:column;height:auto}.paneles button{height:300px;flex:none}.antes{aspect-ratio:4/5}.antes>div img{width:76%}.antes>div img.alto{height:46%;width:auto}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+
+.nx .portada{--sh:rgba(60,4,10,.78);background:#2a0508}.nx .portada>img{object-position:50% 50%}
+.mundos{display:grid;grid-template-columns:1fr 1fr;gap:16px}.mundos div{border-radius:6px;padding:clamp(26px,3.4vw,44px);min-height:250px;display:flex;flex-direction:column;justify-content:space-between}
+.mundos b{font:700 clamp(30px,3.4vw,50px)/.95 "Oswald","Inter Tight",sans-serif;text-transform:uppercase;letter-spacing:-.01em}.mundos p{margin:0;font-size:18px;line-height:1.45;max-width:24em}
+.marcas4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.marcas4 div{border-radius:6px;display:grid;place-items:center;height:210px;padding:24px}.marcas4 img{width:auto;max-width:84%;max-height:62%}.marcas4{grid-template-columns:repeat(2,minmax(0,1fr))}.marcas4 div{height:260px}
+.visor{position:relative;border-radius:6px;overflow:hidden;background:#d7d7d7}.visor img{animation:fa .4s both}
+.visor .ctl{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:2px;background:#fff;border-radius:999px;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}.visor .ctl button{width:46px;height:46px;border:0;border-radius:50%;background:none;cursor:pointer;display:grid;place-items:center;color:#3b2a2c}.visor .ctl button:hover{background:#3b2a2c;color:#fff}.visor .ctl svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.visor .ctl span{min-width:56px;text-align:center}
+.minis8{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:10px}.minis8 button{padding:0;border:2px solid transparent;border-radius:4px;overflow:hidden;cursor:pointer;background:none;opacity:.6;transition:opacity .2s}.minis8 button[aria-current=true]{border-color:#b3203a;opacity:1}.minis8 button:hover{opacity:1}
+.tarj{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tarj .r{box-shadow:0 14px 34px rgba(40,10,40,.18);transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tarj .r:hover{transform:translateY(-6px) rotate(-1deg)}
+.redes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.web{display:grid;grid-template-columns:340px minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}.web .av img{border-radius:50%;aspect-ratio:1;object-fit:cover}.web .av p{margin:18px 0 0;font-size:17px;line-height:1.4;text-align:center}.web .av b{display:block;font-size:20px}
+.web ol{list-style:none;margin:0;padding:0;counter-reset:n;border-top:2px solid #262626}.web li{counter-increment:n;display:grid;grid-template-columns:64px 220px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid #ddd;font-size:17px;line-height:1.45}.web li::before{content:"0" counter(n);font:700 28px/1 "Oswald","Inter Tight",sans-serif;color:#b3203a}.web li b{font-size:19px}
+@media (max-width:800px){.web{grid-template-columns:minmax(0,1fr)}.web .av{width:220px;margin:0 auto}.web li{grid-template-columns:48px minmax(0,1fr)}.web li span{grid-column:2}}
+@media (max-width:800px){.mundos,.tarj,.redes{grid-template-columns:minmax(0,1fr)}.marcas4{grid-template-columns:1fr 1fr}.marcas4 div:first-child,.marcas4 div:nth-child(2){height:200px}.minis8{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.ig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(32px,5vw,72px);align-items:start;background:#E4E2DE url(assets/2a3557e0aa72d83c897c5eb99f6ca26a.jpg) center/cover;border-radius:6px;padding:clamp(24px,4vw,56px)}
+.igtx .h{display:block;font:400 clamp(48px,5vw,72px)/.9 "Bebas Neue",sans-serif;color:#1E1E1E}.igtx ol{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px;font:17px/1.45 Barlow,"Inter Tight",sans-serif;color:#1E1E1E}.igtx li{display:grid;grid-template-columns:34px 1fr}.igtx li i{font:400 26px/1 "Bebas Neue";font-style:normal;color:#8A1725}
+.tex{background:#8A1725 url(assets/e198769fc7d3f06675a4a5a4e7e58895.jpg) center/cover}.gtex{background:#E4E2DE url(assets/2a3557e0aa72d83c897c5eb99f6ca26a.jpg) center/cover}
+.igfeed{font-family:Barlow,"Inter Tight",sans-serif;color:#1E1E1E;max-width:620px;justify-self:center;width:100%}
+.perfil{display:flex;align-items:center;gap:14px;background:#F6F4F1;border-radius:14px;padding:12px 16px;margin-bottom:12px;font-size:14px;line-height:1.3}.perfil b{display:block;font-size:16px}.perfil .av{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;flex:none}.perfil .av img{width:40px}.perfil em{margin-left:auto;font-style:normal;background:#8A1725;color:#F3EFEA;border-radius:999px;padding:8px 14px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.grid>div{aspect-ratio:4/5;position:relative;overflow:hidden;box-sizing:border-box}
+.grid .c{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#F3EFEA}.grid .c small{font-size:11px;letter-spacing:.14em;text-transform:uppercase}.grid .gtex.c small{color:#1E1E1E}.grid small.pill{border:1.5px solid #1E1E1E;border-radius:999px;padding:5px 12px;font-style:italic;letter-spacing:.06em}
+.grid .f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.grid .f>div{position:absolute;left:10px;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px;color:#F3EFEA}.grid .f b{font:400 clamp(17px,1.6vw,22px)/.92 "Bebas Neue"}
+.grid .f .bar{left:0;right:0;bottom:0;padding:10px;background:#1E1E1E;font:400 clamp(16px,1.5vw,20px)/.95 "Bebas Neue"}
+.et{align-self:flex-start;border-radius:999px;padding:4px 9px;font:600 10px/1 Barlow,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.grid .t{padding:14px;display:flex;flex-direction:column;justify-content:space-between}.grid .t b{font:400 clamp(20px,2vw,28px)/.9 "Bebas Neue"}.grid .t small{font-size:11px;letter-spacing:.1em;text-transform:uppercase}.grid .t small.r{font:400 16px "Bebas Neue";color:#8A1725;letter-spacing:0}
+.grid .tex.t{color:#F3EFEA;justify-content:flex-start;gap:8px}.grid .t ul{list-style:none;margin:auto 0 0;padding:0;display:grid;gap:5px;font-size:12px}.grid .t li{border-top:1px solid rgba(243,239,234,.5);padding-top:4px}
+.web.solo{display:block}
+@media (max-width:800px){.ig{grid-template-columns:minmax(0,1fr)}.perfil em{display:none}}
+</style>
+</helmet>
+<div style="width:100%;overflow:hidden">
+<header class="nav" ref="{{tope}}"><a class="bz" href="index.html" style="font-size:26px">MARIANA´S<br>PORTFOLIO</a>
+<nav><a href="proyectos.html">Proyectos</a><a href="lab-ia.html">Lab IA</a><a href="sobre-mi.html">Sobre mí y contacto</a></nav></header>
+<div class="nx">
+<section class="portada"><img src="assets/33879945f9fb424cb88217d3f2187a73.webp" alt="Manos de un técnico reparando un portátil bajo luz roja">
+<div><img src="assets/859fd717d0e2104d2a8c381597a43bf2.png" alt="Logo de Nexa" style="width:min(320px,62%)"><p>Soporte, diseño e implementación para empresas.</p></div></section>
+
+<section class="sec">
+<div class="dos"><h1 class="bz h2">técnica<br>y creativa</h1>
+<p class="p" style="font-size:clamp(20px,1.7vw,24px)">Nexa acompaña a empresas con soporte, diseño e implementación: de mantener sus equipos a construir su marca. Le hice la marca, el catálogo de servicios, las tarjetas, el perfil de redes y el guion de su página web.</p></div>
+<dl class="ficha"><div><dt>Cliente</dt><dd>Nexa</dd></div><div><dt>Año</dt><dd>2026</dd></div><div><dt>Mi rol</dt><dd>Líder de marca y comunicación</dd></div><div><dt>Entregables</dt><dd>Logo, catálogo de servicios, tarjetas, perfil de redes y estructura web</dd></div><div><dt>Herramientas</dt><dd>Illustrator, Photoshop e IA generativa</dd></div></dl>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">dos mundos</h2><p class="p">El reto era que la misma marca vendiera soporte técnico y branding sin parecer dos empresas.</p></div>
+<div class="mundos"><div style="background:#d7d7d7;color:#262626"><b>Tecnología e<br>infraestructura</b><p>Diagnóstico, mantenimiento, hardware, cámaras, soporte y nube.</p></div><div style="background:#b3203a;color:#fff"><b>Branding<br>y visual</b><p>Logos, identidad, piezas, redes y dotación personalizada.</p></div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">letras con peso</h2><p class="p">Una palabra corta y redonda, con textura de impresión: en rojo, sobre rojo y en negativo.</p></div>
+<div class="marcas4"><div style="background:#b3203a"><img src="assets/859fd717d0e2104d2a8c381597a43bf2.png" alt="Logo de Nexa en blanco sobre rojo"></div><div style="background:#efede9"><img src="assets/f40f40e2242f9bcc3e20222ac14354e1.png" alt="Logo de Nexa en rojo"></div><div style="background:#262626"><img src="assets/859fd717d0e2104d2a8c381597a43bf2.png" alt="Logo en blanco sobre negro"></div><div style="background:#d7d7d7"><img src="assets/fe06278e26d80837fc696fa51d610f0e.png" alt="Logo en negro sobre gris"></div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">el catálogo</h2><p class="p">Ilustración en blanco y negro con grano, títulos verticales y el rojo para abrir y cerrar. Pasa las páginas.</p></div>
+<div class="visor"><img src="{{catSrc}}" alt="{{catAlt}}"><div class="ctl"><button type="button" onClick="{{atras}}" aria-label="Página anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span aria-live="polite">{{catN}}</span><button type="button" onClick="{{sigue}}" aria-label="Página siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+<div class="minis8"><sc-for list="{{pags}}" as="g"><button type="button" aria-current="{{g.on}}" aria-label="{{g.t}}" onClick="{{g.pick}}"><img src="{{g.s}}" alt="" loading="lazy"></button></sc-for></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">tarjetas</h2><p class="p">Morado y naranja con la misma textura: la marca se sale del rojo sin dejar de ser ella.</p></div>
+<div class="tarj"><div class="r"><img src="assets/b421240981b26cfe623772c14727c26c.webp" alt="Tarjeta de Mariana Cano, líder de marca y comunicación" loading="lazy"></div><div class="r"><img src="assets/636cb7dc688788d1935bb72abb84f395.webp" alt="Tarjeta general de Nexa" loading="lazy"></div></div>
+</section>
+
+<section class="sec">
+<div class="cab"><h2 class="bz h2">en redes</h2><p class="p">Un feed que muestra a Nexa trabajando: manos reales, oficinas y pymes, en blanco y negro o en duotono rojo.</p></div>
+<div class="ig"><div class="igtx"><b class="h">@hellonexa_</b>
+<ol><li><i>01</i><span><b>Servicio en acción.</b> Foto documental con una etiqueta de área.</span></li><li><i>02</i><span><b>Tip práctico.</b> Carrusel tipográfico sobre gris o rojo.</span></li><li><i>03</i><span><b>Proceso y cotización.</b> Cómo trabajamos, en cuatro pasos.</span></li></ol>
+<p class="nota">Posts de 1080 × 1350 con titulares en Bebas Neue. Fotos generadas con IA para la propuesta.</p></div>
+<div class="igfeed"><div class="perfil"><span class="av tex"><img src="assets/abfe03c92a755265696d961f8add6ab6.png" alt=""></span><span><b>hellonexa_</b>Soporte, diseño e implementación para empresas · Medellín</span><em>Cotiza por WhatsApp</em></div>
+<div class="grid">
+<div class="tex c"><img src="assets/abfe03c92a755265696d961f8add6ab6.png" alt="" style="width:70%"><small>Hola, somos nexa</small></div>
+<div class="f"><img src="assets/dc0ff9fad63ed071c95daa5e61f00df9.jpg" alt="Instalación de una cámara de seguridad"><div><span class="et" style="background:#F3EFEA;color:#8A1725">Tecnología</span><b>Cámaras que cuidan tu negocio</b></div></div>
+<div class="gtex t"><small class="r">Tip 01</small><b>3 señales de que tu PC necesita mantenimiento</b><small>Desliza →</small></div>
+<div class="f"><img src="assets/0516cb243df25a822101c151c488d116.jpg" alt="Bocetos de logos a lápiz"><div><span class="et" style="background:#8A1725;color:#F3EFEA">Branding</span></div></div>
+<div class="tex t"><b>¿Cómo cotizamos?</b><ul><li>01 Escuchamos</li><li>02 Definimos</li><li>03 Cotizamos</li><li>04 Implementamos</li></ul></div>
+<div class="f"><img src="assets/6303a793e71a72f466a0174a065f7fc6.jpg" alt="Mug, camiseta, tote bag y tarjetas con el logo de Nexa"><div><span class="et" style="background:#1E1E1E;color:#F3EFEA">Dotación</span></div></div>
+<div class="f"><img src="assets/01b0bf8065e683670c4c57e4ebfd8074.jpg" alt="Emprendedora en su tienda con una tableta"><div class="bar">Para pymes que quieren avanzar con estructura</div></div>
+<div class="f"><img src="assets/10c6543ed2238c8456e42c3628b55291.jpg" alt="Reparación de un portátil"><div><span class="et" style="background:#F3EFEA;color:#8A1725">Soporte</span><b>Mantenimiento preventivo</b></div></div>
+<div class="gtex c"><img src="assets/4650fb5c6c5b187d402aac2ddb4c3f51.png" alt="" style="width:66%"><small class="pill">Cotiza tu servicio</small></div>
+</div></div></div>
+</section>
+<section class="sec">
+<div class="cab"><h2 class="bz h2">y la web</h2><p class="p">El guion de la página, sección por sección, del titular a la cotización.</p></div>
+<div class="web solo"><ol><li><b>Inicio</b>Soluciones en tecnología, soporte y comunicación visual. Botones: cotizar y ver servicios.</li><li><b>Qué es Nexa</b>Servicios técnicos y creativos en un mismo lugar.</li><li><b>Áreas de servicio</b>Cuatro tarjetas, de la infraestructura a la dotación.</li><li><b>Cómo trabajamos</b>Escuchamos, definimos, cotizamos e implementamos.</li><li><b>Por qué elegirnos</b>Atención personalizada y acompañamiento de principio a fin.</li><li><b>Casos</b>Piezas de marca, catálogos y servicios técnicos, con antes y después.</li><li><b>Cierre</b>¿Necesitas una solución puntual o un servicio más completo? Solicitar cotización.</li></ol></div>
+</section>
+
+</div>
+<section class="sec fin"><h2 class="bz h2">sigue explorando</h2>
+<div><a class="btn r" href="proyectos.html">Volver al archivo creativo</a><a class="btn" href="index.html">Volver al inicio</a><button type="button" class="btn" onClick="{{subir}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7"/></svg>Volver arriba</button></div></section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 6000}}'>
+const P = [["assets/95f2d7b1d44cc593f54a374da6269adb.webp", "Nosotros"], ["assets/1b56d7f8f7e4d458c9aeb16ef0d25d8d.webp", "Áreas de servicio"], ["assets/c65f8cdbc094d216be985c81e9977473.webp", "Tecnología e infraestructura"], ["assets/932cbef8446c81d3786f7ccab32b4bf3.webp", "Branding e identidad"], ["assets/e309a552ae97984f42090ef9c63e15ca.webp", "Diseño y comunicación"], ["assets/c0ea7db47af28886da017418f8a3c03d.webp", "Dotación y merchandising"], ["assets/9caa80946a39767d2088520439cba8ee.webp", "Contacto"]];
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { c: 0 }; }
+renderVals() {
+const c = this.state.c, N = P.length, go = (i) => this.setState({ c: (i + N) % N });
+return { catSrc: P[c][0], catAlt: P[c][1], catN: (c + 1) + ' / ' + N, atras: () => go(c - 1), sigue: () => go(c + 1),
+pags: P.map((d, i) => ({ s: d[0], t: d[1], on: i === c ? 'true' : 'false', pick: () => go(i) })), tope: (n) => { if (n) this.n0 = n; }, subir: () => { if (this.n0) this.n0.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); } };
+}
+}
+</script>
+</body>
+</html>

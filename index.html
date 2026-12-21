@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.png">
+<meta name="description" content="Portafolio de Mariana Cano, diseñadora gráfica y directora de arte en Medellín.">
+
+<title>Home de Mariana Cano</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;display=swap">
+<style>
+@font-face{font-family:"Bootzy TM";src:url("assets/914775959b881dc2445cf12e2f684a62.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url("assets/7b5eb1be9f4e88c5dc8b23b889f11575.woff2") format("woff2");font-display:swap}
+body{margin:0;font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif;color:#3b2a2c;background:#fff}
+a{color:#3b2a2c;text-decoration:none}a:hover{color:#c42b34}
+.bz{font-family:"Bootzy TM","Inter Tight",sans-serif;font-weight:400;letter-spacing:.012em;word-spacing:-.06em;line-height:.95;margin:0}
+.btn{font:600 17px/1 "Inter Tight",sans-serif;min-height:50px;padding:0 26px;border-radius:999px;border:2px solid #3b2a2c;background:none;color:#3b2a2c;cursor:pointer;display:inline-flex;align-items:center;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:#3b2a2c;color:#fff}.btn.r{background:#c42b34;border-color:#c42b34;color:#fff}.btn.r:hover{background:#3b2a2c;border-color:#3b2a2c}
+a:focus-visible,button:focus-visible{outline:3px solid #c42b34;outline-offset:4px}
+.nav{position:absolute;z-index:2;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 32px;padding:14px clamp(20px,5vw,72px)}
+.nav nav{display:flex;gap:0 28px;flex-wrap:wrap;font-size:17px;font-weight:500}.nav a{padding:12px 0}
+.fold{position:relative;display:block;width:100%;aspect-ratio:4340/3220;container-type:inline-size;perspective:1600px;padding:0;border:0;background:none;font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.capa,.sitio{position:absolute;display:block}.capa>img,.hoja img,.pes img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sombra{position:absolute;left:4%;right:12%;bottom:-.5%;height:5%;background:rgba(59,42,44,.34);filter:blur(1.6cqw);border-radius:50%}
+.hoja{position:absolute;inset:0;display:block;transition:transform .6s cubic-bezier(.3,1.2,.45,1);filter:drop-shadow(0 .2cqw .5cqw rgba(59,42,44,.22))}
+.frente{transform-origin:50% 100%;transition:transform .55s cubic-bezier(.3,1.15,.45,1)}
+.pes{position:absolute;display:block}
+.num{position:absolute;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:3.6cqw;line-height:1}
+.nombre{position:absolute;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-weight:600;font-size:4cqw;line-height:1;white-space:nowrap;color:#3b2a2c}.nombre span{transform:rotate(180deg)}
+.s1 .hoja{transition-delay:.06s}.s2 .hoja{transition-delay:.04s}.s3 .hoja{transition-delay:.02s}
+.fold:hover .s1 .hoja{transform:translate(-3%,-20%) rotate(-2deg)}
+.fold:hover .s2 .hoja{transform:translate(2%,-8.5%) rotate(1.4deg)}
+.fold:hover .s3 .hoja{transform:translate(-4%,-9.5%) rotate(-1deg)}
+.fold:hover .s4 .hoja{transform:translate(1%,-6%) rotate(.6deg)}
+.fold:hover .frente{transform:rotateX(-13deg)}
+.fold:focus-visible .s1 .hoja{transform:translate(-3%,-20%) rotate(-2deg)}
+.fold:focus-visible .s2 .hoja{transform:translate(2%,-8.5%) rotate(1.4deg)}
+.fold:focus-visible .s3 .hoja{transform:translate(-4%,-9.5%) rotate(-1deg)}
+.fold:focus-visible .s4 .hoja{transform:translate(1%,-6%) rotate(.6deg)}
+.fold:focus-visible .frente{transform:rotateX(-13deg)}
+.hero{position:relative;width:100%;aspect-ratio:3868/1272;overflow:hidden;isolation:isolate;container-type:inline-size}
+.hero>img,.hero>.letras{position:absolute}.movil{display:none}
+.letras{left:4.5%;top:21.5%;margin:0;height:.78em;font:400 21cqw/1 "Bootzy TM",sans-serif;color:#fff;white-space:nowrap;overflow:hidden;display:none}
+.letras span{display:inline-block;animation:sube .9s cubic-bezier(.2,.9,.25,1) both}
+.titulo{animation:entra 1s .15s cubic-bezier(.2,.8,.25,1) both}
+.mari{animation:volar 6s ease-in-out infinite;transform-origin:50% 42%}
+@keyframes sube{from{transform:translateY(105%)}to{transform:none}}
+@keyframes entra{from{transform:translateY(9%)}to{transform:none}}
+@keyframes volar{0%,100%{transform:none}30%{transform:translateY(-.8%) rotate(-1.1deg)}65%{transform:translateY(.4%) rotate(.8deg)}}
+.sec{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:0 clamp(20px,5vw,72px)}
+.h2{font-size:clamp(44px,5.6vw,80px)}
+.p{font-size:19px;line-height:1.5;margin:0;max-width:34em;text-wrap:pretty}
+.dos{display:flex;flex-wrap:wrap;gap:48px clamp(40px,7vw,104px);align-items:center}
+.marcas{display:flex;flex-wrap:wrap;gap:12px}
+.marca{flex:1 1 152px;aspect-ratio:2/1;border-radius:6px;overflow:hidden}.marca img{width:100%;height:100%;object-fit:cover;display:block}
+.minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:56px 32px}
+.mini{display:block}.mini>span{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:6px}.mini img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.8,.2,1)}.mini:hover img{transform:scale(1.035)}
+.mini strong{display:block;margin-top:16px;font-size:24px;font-weight:700;letter-spacing:-.02em}.mini em{font-style:normal;font-size:17px;color:#6a5558}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:40px 40px}.serv h3{margin:0 0 10px;font-size:24px;line-height:1.15;font-weight:700;letter-spacing:-.02em}
+.ia{display:grid;grid-template-columns:1.275fr 1fr .75fr;gap:16px}.ia img{width:100%;height:100%;object-fit:cover;display:block;border-radius:6px}
+.cierre{position:relative;aspect-ratio:2880/1328;container-type:inline-size;color:#2a2526}.cierre picture,.cierre picture img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cierre h2{position:absolute;left:9.2%;top:40.9%;width:37%;height:46%;display:flex;align-items:center;font-size:7.9cqw;line-height:.92;white-space:nowrap}
+.pie{position:absolute;left:52.5%;right:12%;top:40.9%;height:46%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:clamp(16px,2.4cqw,44px)}.pie div{display:flex;flex-wrap:wrap;gap:0 clamp(14px,2cqw,32px);font-size:clamp(15px,1.35cqw,22px);font-weight:600}.pie div a{padding:12px 0;color:#2a2526}.pie div a:hover{color:#c42b34}
+@media (hover:none){.fold .s1 .hoja{transform:translate(-3%,-20%) rotate(-2deg)}
+.fold .s2 .hoja{transform:translate(2%,-8.5%) rotate(1.4deg)}
+.fold .s3 .hoja{transform:translate(-4%,-9.5%) rotate(-1deg)}
+.fold .s4 .hoja{transform:translate(1%,-6%) rotate(.6deg)}
+.fold .frente{transform:rotateX(-13deg)}
+}
+@media (max-width:700px){.cierre{aspect-ratio:1170/1300}.cierre h2{left:13.5%;top:19.4%;width:80%;height:42.6%;font-size:14.2cqw}.pie{left:20px;right:17%;top:64%;height:33%;justify-content:flex-start;gap:6px}.pie div{font-size:16px;gap:0 18px}.pie div a{padding:8px 0}.nav{padding-top:8px;gap:0}.nav nav{font-size:16px}.nav a{padding:8px 0}.hero .letras{top:24.5%}.hero{aspect-ratio:4/5}.hero .ancho{display:none}.hero .movil{display:block;inset:0;width:100%;height:100%}.letras{display:block}.ia{grid-template-columns:1fr 1fr}.ia img:first-child{grid-column:span 2}}
+.tira{display:flex;gap:6px;height:clamp(440px,38vw,560px)}.tira a{flex:1 1 0;min-width:0;position:relative;overflow:hidden;background:#222;transition:flex-grow .65s cubic-bezier(.2,.9,.25,1)}.tira a:hover,.tira a:focus-visible{flex-grow:2.5}.tira img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (max-width:700px){.tira{flex-direction:column;height:640px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+</style>
+</helmet>
+<div style="position:relative;width:100%;overflow:hidden">
+<header class="nav"><a class="bz" href="index.html" style="font-size:26px">MARIANA´S<br>PORTFOLIO</a>
+<nav style="max-width: 100%; width: 477px; gap: 0 12px; justify-content: space-between; font-weight: 700; font-style: normal; text-decoration-line: none"><a href="proyectos.html">Proyectos</a><a href="lab-ia.html">Lab IA</a><a href="sobre-mi.html">Sobre mí y contacto</a></nav></header>
+<section class="hero" aria-label="Portfolio de Mariana Cano">
+<img class="ancho" src="assets/ece70354a4a472497c9f1c68c92559ed.webp" alt="Retrato de Mariana en collage, en tono rojo, con azaleas y papel rasgado" style="inset:0;width:100%;height:100%">
+<img class="movil" src="assets/027fa11771665e8670c4d6e144089e2d.webp" alt="Retrato de Mariana en collage, en tono rojo, con azaleas y papel rasgado" style="">
+<div class="letras" aria-hidden="true"><span style="animation-delay:0.15s">P</span><span style="animation-delay:0.21s">O</span><span style="animation-delay:0.27s">R</span><span style="animation-delay:0.33s">T</span><span style="animation-delay:0.39s">F</span><span style="animation-delay:0.45s">O</span><span style="animation-delay:0.51s">L</span><span style="animation-delay:0.57s">I</span><span style="animation-delay:0.63s">O</span></div>
+<img class="ancho mari" src="assets/924b8a0d661c1576352eb4a39653b881.webp" alt="" style="left:21.742%;top:28.223%;width:23.552%;height:71.777%">
+<img class="ancho titulo" src="assets/0414fa1fd44b485a27524b440176e838.webp" alt="Portfolio" style="left:7.497%;top:61.871%;width:63.159%;height:29.481%">
+<img class="ancho mari" src="assets/ffa61c5766eb6e0ba83879195fc71579.webp" alt="" style="left:21.742%;top:28.223%;width:23.552%;height:71.777%">
+</section>
+
+<section class="sec dos" style="padding-top:clamp(64px,8vw,112px)">
+<div style="flex:1 1 480px;min-width:0">
+<h1 class="bz" style="font-size: clamp(64px,9.4vw,136px); line-height: .84; font-weight: 400; font-style: normal">MARIANA<br>CANO</h1>
+<p style="margin: 32px 0 0; font-size: clamp(26px,2.6vw,36px); line-height: 1.15; font-weight: 600; letter-spacing: -.02em; color: #c42b34; text-wrap: balance; font-style: italic; width: 564px; max-width: 100%">La creatividad como transformación</p>
+<p class="p" style="margin-top: 20px; font-weight: 400; font-style: normal">Soy diseñadora gráfica y creativa visual en Medellín. Hago marcas, campañas y contenido con IA para negocios que quieren una identidad clara y con carácter.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:36px"><a class="btn r" href="proyectos.html">Ver proyectos</a><a class="btn" href="sobre-mi.html">Hablemos</a></div>
+</div>
+<div style="flex: 0 1 519px; width: 519px; max-width: 100%; aspect-ratio: 1040 / 940; border-radius: 6px; overflow: hidden; background: #f6dcd6"><video src="assets/b3c0e7afa4025d26d966c85f3d8a0e09.mp4" poster="assets/e0206975dc3da1db17d8b4561a6f10c9.jpg" ref="{{auto}}" muted loop playsinline aria-label="Collage animado de Mariana en cinco poses" style="width:100%;height:100%;object-fit:cover;display:block"></video></div>
+</section>
+
+<section class="sec" style="padding-top:clamp(88px,10vw,144px)">
+<h2 style="margin:0 0 24px;font-size:24px;font-weight:700;letter-spacing:-.02em">Marcas con las que he trabajado</h2>
+<div class="marcas">
+<div class="marca"><img src="assets/5d255bcb7b8b5f6a1442d45f64c2e28c.png" alt="RCKT"></div>
+<div class="marca"><img src="assets/0f0e17ea5518b3e2be644f7f94345ff7.png" alt="Lymon"></div>
+<div class="marca"><img src="assets/4d3e206f6e475b3831cc2c2b0de081b2.png" alt="LyHost"></div>
+<div class="marca"><img src="assets/d9f8f2dd1b697e93e1a7ca21a57d9726.png" alt="Nexa"></div>
+<div class="marca"><img src="assets/ecbc5c4f43548cd37e31ac612603c089.png" alt="UEPA"></div>
+<div class="marca"><img src="assets/fe4572a6ad3b62ad503fb1eb9afb267a.png" alt="BlueMont"></div>
+</div>
+</section>
+
+<section class="sec" style="padding-top:clamp(88px,9vw,132px)">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;margin-bottom:48px"><h2 class="bz h2">proyectos destacados</h2><a class="btn" href="proyectos.html">Ver todos</a></div>
+<div class="minis">
+<a class="mini" href="rckt.html"><span><img src="assets/536d75d6031a8f228167bc1931287515.webp" alt="Portada del proyecto RCKT"></span><strong>RCKT</strong><em>Marca completa</em></a>
+<a class="mini" href="lyhost.html"><span><img src="assets/f5620129f8be2cc8f86eb68c4ef48074.webp" alt="Portada del proyecto Lyhost"></span><strong>Lyhost</strong><em>Marca y página web</em></a>
+<a class="mini" href="lymon.html"><span><img src="assets/32b198b2e5215a6071fba7da70e38844.webp" alt="Portada del proyecto Lymon"></span><strong>Lymon</strong><em>Rediseño de marca</em></a>
+<a class="mini" href="nexa.html"><span><img src="assets/484f9a11a826031b963e741e03a7333b.webp" alt="Portada del proyecto Nexa"></span><strong>Nexa</strong><em>Marca y catálogo</em></a>
+<a class="mini" href="fx.html"><span><img src="assets/f43d693570e9dfef0c4f26057d531e27.webp" alt="Portada del proyecto FX Design"></span><strong>FX Design</strong><em>Identidad comunicacional</em></a>
+<a class="mini" href="uepa.html"><span><img src="assets/6f4ce29887f8b0480eef31d84ba9513e.webp" alt="Portada del proyecto UEPA"></span><strong>UEPA</strong><em>Identidad comunicacional</em></a>
+</div>
+</section>
+
+<section class="sec dos" style="padding-top:clamp(96px,10vw,144px)">
+<a class="fold" href="proyectos.html" aria-label="Abrir el archivo de proyectos" style="flex:1 1 440px;width:auto;max-width:620px">
+<span class="sombra"></span>
+<span class="capa fondo" style="left:3.479%;top:9.658%;width:83.71%;height:87.671%"><img src="assets/a514388604c1e8f75959fdeb1e5c1b4f.webp" alt=""></span>
+<span class="sitio s1" style="left:8.479%;top:18.075%;width:89.562%;height:80.062%"><span class="hoja"><img src="assets/2d1f5801c18b7a2f616fa21167df2474.webp" alt=""></span></span>
+<span class="sitio s2" style="left:8.479%;top:10.466%;width:83.871%;height:78.478%"><span class="hoja"><img src="assets/dbaaa89362cf8ba8e76b3a7f39265ef2.webp" alt=""></span></span>
+<span class="sitio s3" style="left:14.931%;top:13.882%;width:80.484%;height:71.677%"><span class="hoja"><img src="assets/4e90a0d9cb2871e67f6d2ad8fe98e23a.webp" alt=""></span></span>
+<span class="sitio s4" style="left:7.88%;top:15.342%;width:85.069%;height:77.919%"><span class="hoja"><img src="assets/f2f3a389bd4c1f459a39be6838dc75c7.webp" alt=""></span></span>
+<span class="capa frente" style="left:2.051%;top:10.466%;width:85.138%;height:87.671%"><span class="pes" style="left:5.819%;top:-9.884%;width:30.906%;height:10.414%"><img src="assets/2d485f9f844a4a66e61858ede6dfcfc9.webp" alt=""></span><span class="num" style="left:9.499%;top:-9.281%;width:22.192%;height:9.211%;color:#3b2a2c">12</span><img src="assets/90d173421d6648ac3043a65849558e7d.webp" alt=""><span class="nombre" style="left:56.616%;top:46.440%;width:15.832%;height:44.917%"><span>Proyectos</span></span></span>
+</a>
+<div style="flex:1 1 360px"><h2 class="bz h2">mi archivo creativo</h2><p class="p" style="margin:24px 0 32px">Cada proyecto tiene su carpeta, con el proceso completo: estrategia, identidad, aplicaciones y piezas finales.</p><a class="btn" href="proyectos.html">Abrir el archivo</a></div>
+</section>
+
+<section class="sec" style="padding-top:clamp(88px,9.5vw,136px)">
+<h2 class="bz h2" style="margin-bottom:48px">en qué te ayudo</h2>
+<div class="serv">
+<div><h3>Branding e identidad</h3><p style="margin:0;font-size:17px;line-height:1.5">Estrategia, logo y sistema visual para marcas nuevas o que necesitan un cambio.</p></div>
+<div><h3>Dirección de arte</h3><p style="margin:0;font-size:17px;line-height:1.5">El concepto, la foto y el tono de cada pieza, para que todo se sienta de la misma marca.</p></div>
+<div><h3>Campañas y contenido</h3><p style="margin:0;font-size:17px;line-height:1.5">Banners, posts, carruseles y reels, desde la idea hasta la pieza final.</p></div>
+<div><h3>IA creativa</h3><p style="margin:0;font-size:17px;line-height:1.5">Fotografía de producto y video hechos con inteligencia artificial y retocados a mano.</p></div>
+</div>
+</section>
+
+<div style="padding-top:clamp(88px,9.5vw,136px)"><nav class="tira" aria-label="Fotos del Lab IA"><a href="lab-ia.html" aria-label="Abrir el Lab IA: Emblema de JURA en primer plano"><img src="assets/555e8063c0d6885ecddbe5a11ba82ed3.webp" alt="" style="object-position:50% 50%"></a><a href="lab-ia.html" aria-label="Abrir el Lab IA: Espuma de un capuchino con vapor"><img src="assets/370fdf394fb17b3374fd1fba6f68d42f.webp" alt="" style="object-position:50% 78%"></a><a href="lab-ia.html" aria-label="Abrir el Lab IA: Horno rojo Alfa con el fuego encendido"><img src="assets/bd1beaa4f276626d468aae80d91c0850.webp" alt="" style="object-position:50% 50%"></a><a href="lab-ia.html" aria-label="Abrir el Lab IA: Bola de helado sobre un vaso de licuadora, fondo morado"><img src="assets/50abe820f22b85efc32550b5e4c46907.webp" alt="" style="object-position:16% 50%"></a><a href="lab-ia.html" aria-label="Abrir el Lab IA: Carne, vino y una parrilla con brasas junto a la piscina"><img src="assets/145a518cc5f306c784d1af8e588d72ef.webp" alt="" style="object-position:32% 60%"></a></nav>
+</div>
+<section class="sec">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;margin-top:36px"><div><h2 class="bz h2">lab ia</h2><p class="p" style="margin-top:18px">Exploraciones de imagen y video con inteligencia artificial. Parto de una foto real y termino en una escena editorial.</p></div><a class="btn" href="lab-ia.html">Entrar al lab</a></div>
+</section>
+
+<section class="sec dos" style="padding-top:clamp(88px,9.5vw,136px);padding-bottom:clamp(40px,4vw,64px)">
+<div style="flex:0 1 460px;width:460px;aspect-ratio:4/5;border-radius:6px;background:#f9c3cb;overflow:hidden;position:relative"><img src="assets/ee6d2763e3cf53b48da4f251fdbe388f.webp" alt="Mariana Cano con chaqueta negra y una tableta en las manos" style="position: absolute; bottom: -251px; left: 230px; height: 877px; transform: translateX(-50%); width: 496px; object-fit: cover; object-position: 50% 100%"></div>
+<div style="flex:1 1 400px"><h2 class="bz h2">hola, soy mariana</h2><p class="p" style="margin:24px 0 32px">Vivo en Medellín y trabajo en remoto. Vengo del collage, el papel y la botánica, y hoy los mezclo con fotografía e inteligencia artificial. Me gusta que una marca se note hecha por una persona.</p><a class="btn" href="sobre-mi.html">Conóceme</a></div>
+</section>
+
+<footer class="cierre">
+<picture><source media="(max-width:700px)" srcset="assets/c3c484cd06969370a945daa5fca4b4ff.webp"><img src="assets/4c0826c0c7593cb6b5055d50e05d19e7.webp" alt=""></picture>
+<h2 class="bz" aria-label="¿Creamos algo juntos?"><span aria-hidden="true"><span style="display:inline-block;transform:rotate(180deg) translateY(-.06em)">?</span>creamos<br>algo juntos?</span></h2>
+<div class="pie"><a class="btn r" href="sobre-mi.html">Hablemos</a><div><a href="mailto:grafico.artesana@gmail.com">grafico.artesana@gmail.com</a><a href="https://www.linkedin.com/in/mariana-cano-meneses-grafica/">LinkedIn</a><a href="https://www.behance.net/hadaartesana">Behance</a><a href="https://www.instagram.com/solecito.psd/">Instagram</a><a href="cv/">CV</a></div></div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 6085}}'>
+class Component extends DCLogic {
+renderVals() { return { auto: (n) => { if (n && !n.dataset.ok) { n.dataset.ok = 1; n.muted = true; if (!matchMedia('(prefers-reduced-motion: reduce)').matches) n.play().catch(() => {}); } } }; }
+}
+</script>
+</body>
+</html>
