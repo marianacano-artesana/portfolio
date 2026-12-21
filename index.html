@@ -97,7 +97,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c42b34;outline-offset:4p
 <p class="p" style="margin-top: 20px; font-weight: 400; font-style: normal">Soy diseñadora gráfica y creativa visual en Medellín. Hago marcas, campañas y contenido con IA para negocios que quieren una identidad clara y con carácter.</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:36px"><a class="btn r" href="proyectos.html">Ver proyectos</a><a class="btn" href="sobre-mi.html">Hablemos</a></div>
 </div>
-<div style="flex: 0 1 519px; width: 519px; max-width: 100%; aspect-ratio: 1040 / 940; border-radius: 6px; overflow: hidden; background: #f6dcd6"><video src="assets/b3c0e7afa4025d26d966c85f3d8a0e09.mp4" poster="assets/e0206975dc3da1db17d8b4561a6f10c9.jpg" ref="{{auto}}" muted loop playsinline aria-label="Collage animado de Mariana en cinco poses" style="width:100%;height:100%;object-fit:cover;display:block"></video></div>
+<div style="flex: 0 1 519px; width: 519px; max-width: 100%; aspect-ratio: 1040 / 940; border-radius: 6px; overflow: hidden; background: #f6dcd6"><video src="assets/b3c0e7afa4025d26d966c85f3d8a0e09.mp4" poster="assets/e0206975dc3da1db17d8b4561a6f10c9.jpg" ref="{{auto}}" autoplay muted loop playsinline aria-label="Collage animado de Mariana en cinco poses" style="width:100%;height:100%;object-fit:cover;display:block"></video></div>
 </section>
 
 <section class="sec" style="padding-top:clamp(88px,10vw,144px)">
@@ -167,7 +167,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #c42b34;outline-offset:4p
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 6085}}'>
 class Component extends DCLogic {
-renderVals() { return { auto: (n) => { if (n && !n.dataset.ok) { n.dataset.ok = 1; n.muted = true; if (!matchMedia('(prefers-reduced-motion: reduce)').matches) n.play().catch(() => {}); } } }; }
+renderVals() { return { auto: (n) => { if (n && !n.dataset.ok) { n.dataset.ok = 1; n.muted = true; const go = () => n.play().catch(() => {}); go(); ['pointerdown', 'touchstart', 'scroll', 'keydown'].forEach((e) => addEventListener(e, go, { once: true, passive: true })); } } }; }
 }
 </script>
 </body>
