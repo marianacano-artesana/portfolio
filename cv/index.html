@@ -125,9 +125,15 @@ ul{margin:0;padding:0 0 0 10px;list-style:none}li{position:relative;padding:0 0 
     {"titulo": "Diplomado en Comunicaciones Integradas de Marketing", "detalle": "Politécnico de Colombia (2026)"},
     {"titulo": "Diplomado en Gerencia de Marketing", "detalle": "Politécnico de Colombia (2026)"}
   ],
-  "complementaria": [
-    {"titulo": "ChatGPT: Complete ChatGPT Course For Work 2026 (Ethically)!", "detalle": "Udemy (2026)"}
-  ],
+  "complementaria": {"lugar": "Cursos en Udemy", "cursos": [
+    "Habilidades Gerenciales",
+    "Domina la Accountability",
+    "Adobe Premiere Pro CC: Masterclass de Edición de Videos",
+    "After Effects CC: ¡De Cero a Avanzado!",
+    "Social Media Content Creation: Canva Beginner to Advanced",
+    "ChatGPT: Complete ChatGPT Course For Work 2026 (Ethically)!",
+    "Curso Gemini Google Workspace"
+  ]},
   "herramientas": [
     {"tipo": "Diseño", "lista": "Adobe Photoshop, Illustrator, InDesign, Premiere, After Effects, Canva"},
     {"tipo": "IA creativa", "lista": "Higgsfield, Midjourney, Krea, Firefly, entre otros"},
@@ -169,7 +175,7 @@ trabajos('Experiencia profesional', D.experiencia);
 trabajos('Proyectos', D.proyectos);
 const her = `<ul>${D.herramientas.map((x) => li(x.tipo + ': ' + x.lista)).join('')}</ul>`;
 B.push({ h: `<div class="dos"><div>${tit('Formación profesional')}${D.formacion.map(it).join('')}</div><div>${tit('Herramientas')}${her}</div></div>` });
-B.push({ h: `<div class="dos"><div>${tit('Formación complementaria')}${D.complementaria.map(it).join('')}${tit('Idiomas')}<ul>${li(D.idiomas)}</ul></div><div>${tit('Diferencial profesional')}<ul>${D.diferencial.map(li).join('')}</ul></div></div>` });
+B.push({ h: `<div class="dos"><div>${tit('Formación complementaria')}<div class="it"><h3>${e(D.complementaria.lugar)}</h3></div><ul>${D.complementaria.cursos.map(li).join('')}</ul></div><div>${tit('Diferencial profesional')}<ul>${D.diferencial.map(li).join('')}</ul>${tit('Idiomas')}<ul>${li(D.idiomas)}</ul></div></div>` });
 
 const armar = (caja) => {
   caja.innerHTML = ''; const LIM = 1123 - 34; let hoja;
